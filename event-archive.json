@@ -2518,9 +2518,9 @@
     },
     {
       "date": "2026-12-17",
-      "start": "17:30",
-      "end": "19:30",
-      "title": "December Go / Golang meetup: Lightning talks & discussion",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "December Go / Golang meetup: Technical talks & discussion",
       "host": "ChicaGo",
       "orgs": [
         "chicagogo"
@@ -2533,7 +2533,7 @@
         "dev",
         "ai"
       ],
-      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Give a lightning talk! Watch a lightning talk! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: [https://luma.com/h2m5sr2c](https://luma.com/h2m5sr2c) The venue has a capacity limit. **Talks** * Arslan Ametov: XPOS - the tunneling service * Merten van Gerven: Developing multi-repo Go projects with AI - An agent-driven closed-loop workflow **Schedule** * 5:30: Arrive and chat * 6:00: Lightning talks with Q&A * 7:00-7:30: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15).",
+      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Give a technical talk! Watch a technical talk! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: [https://luma.com/h2m5sr2c](https://luma.com/h2m5sr2c) The venue has a capacity limit. **Talks** * Arslan Ametov: XPOS - the tunneling service * Merten van Gerven: Developing multi-repo Go projects with AI - An agent-driven closed-loop workflow **Schedule** * 6:00: Arrive and chat * 6:30: Lightning talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15). [Here](https://youtube.com/playlist?list=PLRa2TeEehiOE) are the videos from the last meetup.",
       "link": "https://www.meetup.com/chicagogo/events/317276584/",
       "feed": "chicagogo",
       "auto": true,
@@ -3463,9 +3463,9 @@
     },
     {
       "date": "2027-01-21",
-      "start": "17:30",
-      "end": "19:30",
-      "title": "January Go / Golang meetup: Lightning talks & discussion",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "January Go / Golang meetup: Technical talks & discussion",
       "host": "ChicaGo",
       "orgs": [
         "chicagogo"
@@ -3475,9 +3475,10 @@
       "area": "",
       "mode": "In person",
       "topics": [
-        "dev"
+        "dev",
+        "ai"
       ],
-      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Watch lightning talks! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: https://luma.com/dicht5v7 The venue has a capacity limit. **Talks** TBD **Schedule** * 5:30: Arrive and chat * 6:00: Lightning talks with Q&A * 7:00-7:30: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15).",
+      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Watch lightning talks! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: https://luma.com/dicht5v7 The venue has a capacity limit. **Talks** * ​Abhishek Tripath: The [ARK](https://github.com/atripati/ark/?utm_source=luma) open source project's runtime supervision and observability for agents * More, email ryan@ryankienstra.com if you want to speak **Schedule** * 6:00: Arrive and chat * 6:30: Lightning talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15).",
       "link": "https://www.meetup.com/chicagogo/events/317514827/",
       "feed": "chicagogo",
       "auto": true,
@@ -3535,6 +3536,31 @@
       "slug": "0566d78cc9bc660c"
     },
     {
+      "date": "2026-12-08",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "AI for Sales - Put AI to Work in Your Everyday Selling",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "pm"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Sales teams lose hours every week to research, admin and follow-ups. In this hands-on hour, learn how to get that time back: prompt AI well, pick the right AI tools for your day and automate repetitive tasks. Leave with a ready-to-use prompt library and the do's and don'ts of using customer data with AI. Then meet other sales professionals in small-group intros. 📍 Where: Join virtually at: [https://4way.im/aisalesac](https://4way.im/aisalesac) 🕓 Run of show: \\* 2nd Tuesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Account executives, SDRs/BDRs and account managers \\* Customer success and partnerships professionals \\* Sales managers and revenue operations teams \\* Founders and consultants who sell 🧠 What you'll take away: \\* How to write better prompts for sales \\* Which AI tools to use, and when \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for prospecting, outreach, call prep and follow-ups \\* How to use AI safely: do's and don'ts for customer data and your CRM 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #AIForSales #AIToolsForSales #PromptingForSales #SalesAutomationWithAI #AIForSalesTeams #AISalesWorkshop",
+      "link": "https://www.meetup.com/ac-ord/events/317611158/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-eb49134fb8ee834d954fc3f9",
+      "slug": "feb55509c79cbb20"
+    },
+    {
       "date": "2026-12-10",
       "start": "18:00",
       "end": "21:00",
@@ -3582,6 +3608,31 @@
       "auto": true,
       "id": "evt-f6a192f33be1b1266d65fe15",
       "slug": "10c823957c80d6e4"
+    },
+    {
+      "date": "2026-12-02",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Build Your First AI Agent - A Hands-On, No-Code Introduction",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Workshop",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "dev"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Everyone is talking about AI agents, but most people haven't built one yet. In this hands-on hour, learn how to give AI clear instructions, pick the right no-code tools (like custom GPTs, Gemini Gems, Claude Projects or Copilot) and build your first agent. Leave with a ready-to-use prompt library and know what never to give an agent. No coding needed. We start with a 5-minute warm-up so everyone keeps up. 📍 Where: Join virtually at: [https://4way.im/buildaiagentac](https://4way.im/buildaiagentac) 🕓 Run of show: \\* 1st Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Operations, project and program managers \\* Administrative and executive assistants \\* Anyone in any role who repeats the same tasks every week \\* Team leads who want to automate recurring work for their team 🧠 What you'll take away: \\* How to tell AI what to do clearly \\* Which no-code tools to use, and when \\* How to automate tasks you repeat and build your first agent \\* Ready-to-use prompts for status reports, meeting notes and sorting your inbox \\* How to use AI safely: what never to share with an agent 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #BuildYourFirstAIAgent #NoCodeAIAgents #AIAgentsForBeginners #AIAutomationForTeams #PromptingForAIAgents #NoCodeAIWorkshop",
+      "link": "https://www.meetup.com/ac-ord/events/317610566/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-ff82c058d6c5b5868c89e831",
+      "slug": "6abc3622e39a42b5"
     }
   ]
 }
