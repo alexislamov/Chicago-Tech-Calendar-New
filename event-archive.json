@@ -2664,6 +2664,31 @@
       "slug": "9463db6b9947cedc"
     },
     {
+      "date": "2026-12-15",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "SheLeads - AI at Work for Working Women",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Women are less likely than men to use AI tools at work, and less likely to be encouraged to try them. This session closes that gap in one practical, judgment-free hour, whatever your role or industry. Learn to prompt AI well, pick the right everyday AI tools and automate repetitive tasks. Leave with a ready-to-use prompt library and clear guidance on using AI safely at work. Then meet other working women in small-group intros. 📍 Where: Join virtually at: [https://4way.im/sheleadsac](https://4way.im/sheleadsac) 🕓 Run of show: \\* 3rd Tuesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Working women in any role, industry or career stage \\* Women managers and team leads helping their teams adopt AI \\* Women in operations, admin, HR, finance and other roles full of repetitive tasks \\* Anyone new to AI at work; no technical background needed 🧠 What you'll take away: \\* How to write better prompts and get better results from AI in any role \\* Which everyday AI tools to use at work, and when \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for reports, emails, meeting notes and planning \\* How to use AI safely: confidential data, fact-checking and company policy 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #SheLeads #WomenInAI #AIForWomen #WomenAtWork #AISkillsForWomen #AIWorkshopForWomen",
+      "link": "https://www.meetup.com/ac-ord/events/317657344/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-03022344d6c0b113a9fb0bab",
+      "slug": "1f39c8e0e9dcc08d"
+    },
+    {
       "date": "2027-01-14",
       "start": "11:00",
       "end": "13:00",
@@ -2915,6 +2940,31 @@
       "slug": "c735f3b6c54b7d9f"
     },
     {
+      "date": "2027-02-18",
+      "start": "17:30",
+      "end": "20:30",
+      "title": "Feb 18 - Chicago AI, ML and Computer Vision Meetup",
+      "host": "Chicago AI, ML and Computer Vision",
+      "orgs": [
+        "aicv"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "ai",
+        "grc",
+        "data"
+      ],
+      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us at Relativity's offices in downtown Chicago on February 18th for the Chicago AI, ML, and Computer Vision Meetup. **[Register to reserve your spot.](https://voxel51.com/events/chicago-ai-ml-and-computer-vision-meetup-february-18-2027)** **Date, Time and Location** Feb 18, 2027 5:30 PM - 8:30 PM CST Relativity 231 S LaSalle St, Chicago, IL 60604 The evening opens with networking, food, and drinks, followed by talks from experts on cutting-edge topics across AI, ML, and computer vision. Space is limited, so register early. ***Note:*** *Our hosts, Relativity, will require an NDA to be signed by attendees in the event confidential information or trade secrets are accidentally revealed during the event.* Talks will include: **From Traces to Trust: Building Continuous Evaluations for Agentic AI** As AI systems evolve from simple chat experiences into complex, multi-step agents, evaluating quality becomes increasingly challenging. In data-sensitive and highly governed environments, teams must balance innovation with reliability, safety, and compliance requirements. This talk explores practical approaches for building continuous evaluation capabilities using production signals, testing frameworks, and automated feedback loops. We'll discuss lessons learned operationalizing evaluations at scale and how evaluation-driven development can help teams build more trustworthy AI systems. Attendees will leave with patterns they can apply to their own AI platforms and products. *About the Speaker* [Sanmeet Kanhere](https://www.linkedin.com/in/sanmeetk/) is a Senior Manager of AI Engineering at Relativity, where he leads teams responsible for AI Platform, MLOps, LLMOps, and evaluation capabilities that support enterprise AI applications. **HockeyAi and use of Triplett Loss algo to re-id tracked players.** resentation reviews work done with Voxel51 as part of Capstone Project at the University of Michigan Applied Data Science Masters Program. The goal of the project is to track a player with the correct identity through 1 full period of play. Voxel51 very instrumental in helping me to organize film, create a data base of 8400 player images, and validating those images. In the presentation I will demonstrate how I was able to use Voxel51 to run experiments on film tracking the player and keypoint landmarks on the ice and the homography used to convert pixel coordinates into geographic coordinates on the playing surface. *About the Speaker* [Eric Winiecke](https://www.linkedin.com/in/eric-winiecke-344475a?utm_source=share_via&utm_-content=profile&utm_medium=member_ios) is a recent graduate of the Applied Data Science Masters Program at the University of Michigan. In addition to his intersts in AI computer vision, he currently works as a technical business analyst at LSEG Data & Analytics.",
+      "link": "https://www.meetup.com/chicago-ai-machine-learning-data-science/events/317663909/",
+      "feed": "aicv",
+      "auto": true,
+      "id": "evt-3f185b9613e67e7a1945d0a0",
+      "slug": "720f4c8b940fa337"
+    },
+    {
       "date": "2026-12-16",
       "start": "17:00",
       "end": "19:00",
@@ -2963,6 +3013,31 @@
       "auto": true,
       "id": "evt-46c2069883517fbc589ac4fa",
       "slug": "ec02c9cf61841a39"
+    },
+    {
+      "date": "2026-12-16",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Global Talent Connect - Upskill with AI",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. You bring skills and experience from around the world. This session helps you add the AI skills employers increasingly look for. In this hands-on hour, explained in plain language, learn to prompt AI well, pick the right everyday AI tools for work and your job search, and automate repetitive tasks. Leave with a ready-to-use prompt library and the basics of using AI safely. No technical background needed. Afterward, stay for optional networking with internationally trained professionals from many fields. 📍 Where: Join virtually at: [https://4way.im/globalconnectac](https://4way.im/globalconnectac) 🕓 Run of show: \\* 3rd Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Internationally trained professionals \\* Newcomers and recent arrivals \\* International students and recent graduates \\* Anyone looking to build practical AI skills for their career 🧠 What you'll take away: \\* How to write better prompts, in plain language \\* Which everyday AI tools to use for work and your job search \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for workplace emails, job applications and interview prep \\* How to use AI safely: what to share, what to double-check and what to avoid 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #GlobalTalentConnect #InternationalProfessionals #AISkillsForNewcomers #AIForJobSeekers #GlobalTalentNetworking #AIWorkshopForInternationalTalent",
+      "link": "https://www.meetup.com/ac-ord/events/317657368/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-4dbcc812aa9b10b457c49857",
+      "slug": "522dd0e1ce2d973f"
     },
     {
       "date": "2026-11-26",
@@ -3089,6 +3164,31 @@
       "auto": true,
       "id": "evt-7954a4d77ff915ce423ee987",
       "slug": "46fa538655fd4fb8"
+    },
+    {
+      "date": "2027-02-09",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Feb 9 - MCP, Agents and Skills Meetup",
+      "host": "Chicago AI, ML and Computer Vision",
+      "orgs": [
+        "aicv"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "ai",
+        "grc",
+        "data"
+      ],
+      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join our virtual meetup to hear talks from experts on cutting-edge topics across MCP, Agents and Skills. **Date, Time and Location** Feb 09, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/mcp-agents-skills-meetup-february-9-2027)** **Prompt Injection Is Not Just a Prompt Problem: Securing Tool-Using AI Agents** In this session, I will discuss why prompt injection in tool-using AI agents is a systems problem, not a prompting one. Through a live demo, I'll show how a poisoned webpage or email can hijack an agent's tools. Then I'll walk through practical defences: least-privilege tools, trust boundaries, human approval gates and output validation. The talk is aimed at AI/ML engineers and architects building LLM agents with tools, at an intermediate level, and runs 15-20 minutes with a short live demo. I can present in person in Hyderabad or virtually. *About the Speaker* [Sachin Agarwal](https://www.linkedin.com/in/sachinagarwal010) is a Staff Software Engineer at Blue Yonder with 14+ years' experience, focused on building and securing tool-using AI agents. **Most Ego Footage Isn't Training Data: Curating and Dense-Captioning First-Person Video for Robotics Learning with TwelveLabs' Pegasus** Robotics teams now record head-cam footage faster than they can use it, and the bottleneck has moved from capture to curation. Raw first-person recordings are full of stretches that should never reach a labeler or a model: phone checks, blocked lenses, black frames, hard head shakes, bystanders' faces and on-screen personal data. Once clean clips are found, the next bottleneck is labeling. Every hand-object interaction needs to be located in time and described: which hand, which object, which tool, and what changed. Doing this by hand is notoriously slow, and general-purpose models struggle with the egocentric viewpoint, where hands sit off-center, lenses distort, the head is always moving, there's no narration, and fast actions fall between sampled frames. This talk walks through an end-to-end pipeline built on TwelveLabs' Pegasus video-language model. First comes a cheap, coarse pass that grades each stretch of footage for lighting, stability, mounting and workspace and drops unusable or sensitive clips. Then comes dense, time-coded captioning of hand-object interactions to produce training-ready labels. You'll leave with practical patterns for prompting and chunking egocentric video, checking label quality, and keeping cost predictable as footage scales to thousands of hours. *About the Speaker* [Yash Gugale](https://www.linkedin.com/in/yashgugale/) is a Senior Forward Deployed Engineer at TwelveLabs in New York, where he builds pipelines that turn raw first-person and robot-camera footage into robotics training data. **Connecting an MCP Tool Is Only Half the Engineering Job** The Model Context Protocol (MCP) makes it easy to plug tools into AI agents: point an agent at a server and within minutes it can query databases, call APIs and take actions. That ease hides the harder half of the job. Once an agent can act, teams must answer questions a demo never raises: who is the agent acting as, what is it allowed to touch, what happens when a tool call times out halfway, and how do you prove afterwards what it did and why? Drawing on building an enterprise AIOps platform with an MCP host, MCP servers and multi-agent orchestration in regulated healthcare, this talk walks through the production layer around an MCP connection: identity-aware access and SSO for agents, validation at the tool boundary, handling unknown outcomes and safe retries, observability and audit trails for every tool call, and packaging tools as reusable, versioned skills. Attendees leave with a practical checklist for hardening any MCP or tool-calling integration, independent of framework or model vendor. *About the Speaker* [Lakshmi Charan Lingisetty](https://www.linkedin.com/in/lakshmi-charan-l/) is an AI/ML Engineer at Optum (UnitedHealth Group) with 5 years of experience building LLM, RAG, NLP and multi-agent AI systems for enterprise healthcare. **Flash Demo: Agents in Action with Voxel51** In this flash demo, Adonai will show some of the agent workflows the Voxel51 team has been building, and how you can put agents to work on your own visual AI data with Voxel51. Expect a quick, hands-on look at what's possible today and how to try it yourself. *About the Speaker* [Adonai Vera](https://www.linkedin.com/in/adonai-vera/) is a Machine Learning Engineer and DevRel at Voxel51 with over 7 years of experience building computer vision and machine learning models using TensorFlow, Docker, and OpenCV.",
+      "link": "https://www.meetup.com/chicago-ai-machine-learning-data-science/events/317661752/",
+      "feed": "aicv",
+      "auto": true,
+      "id": "evt-7b2faeffeba79f1fce4efee0",
+      "slug": "24f924f166bf8ada"
     },
     {
       "date": "2026-12-04",
@@ -3389,6 +3489,31 @@
       "auto": true,
       "id": "evt-b881225b78d9ac3cdee0a183",
       "slug": "e3fa5c837b8b4176"
+    },
+    {
+      "date": "2026-12-09",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "AI for Small Businesses and Nonprofits",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "lead"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Small businesses and nonprofits are already using AI, but few have turned it into repeatable workflows, and many have no AI guidelines at all. This session is for people who do everything on a small team. In this hands-on hour, learn to prompt AI well, pick the right AI tools and automate repetitive tasks. Leave with a ready-to-use prompt library and simple guidelines for using AI responsibly on your team. Then meet other small-team professionals in small-group intros. 📍 Where: Join virtually at: [https://4way.im/smallbusiness-nonprofitsac](https://4way.im/smallbusiness-nonprofitsac) 🕓 Run of show: \\* 2nd Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Small business owners, solopreneurs and their teams \\* Nonprofit staff, development teams and executive directors \\* Freelancers and consultants who serve small organizations \\* Operations and admin staff who keep small teams running 🧠 What you'll take away: \\* How to write better prompts for everyday work \\* Which AI tools suit small teams and nonprofits, and when to use each \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for customer or donor emails, social posts, proposals and grants \\* How to use AI safely, plus simple AI guidelines for your team 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #AIForSmallBusiness #AIForNonprofits #AIToolsForSmallTeams #PromptingForSmallBusiness #AIAutomationForNonprofits #AIWorkshopForSmallTeams",
+      "link": "https://www.meetup.com/ac-ord/events/317657328/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-bb3db16e9d7a488306a21d1c",
+      "slug": "17c9b995f1cf5980"
     },
     {
       "date": "2026-12-24",
