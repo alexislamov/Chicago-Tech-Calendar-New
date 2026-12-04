@@ -2840,6 +2840,31 @@
       "slug": "e26cb04319174c1d"
     },
     {
+      "date": "2027-01-07",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "Burbsec Prime - Sponsor Ops Available!",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "grc",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 **Unlock the Excitement at Burbsec Prime! 🍻🎉** Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec? Look no further—Burbsec Prime is the place to be, and everyone is welcome! 👥 **A Community Just Like You:** We're just like you, and you'll fit right in! Whether you're passionate about infosec, love indulging in memes, enjoy a good beer, or appreciate compliance jokes (among other things), we've got you covered. Our diverse skill set ranges from novice to expert, and yes, we even dabble in paper hat making! 🎩✨ 🤝 **Connections That Matter:** At Burbsec Prime, you'll find more than just like-minded people. You'll make valuable contacts, form genuine friendships, and expand your network of professional connections. These are the kinds of connections that come in handy when you're tackling that thorny problem at work, at home, or in the job market. 💡 **Knowledge Exchange:** Whether you're seeking answers to tough questions or ready to share your expertise, there's always someone at Burbsec Prime who's got your back. We thrive in a collaborative atmosphere where knowledge flows freely, and camaraderie is key. 🕕 **Flexible Timing:** Don't worry about being fashionably late! People will start rolling in after work around 6 pm, and we keep the vibe going until we're done (generally 4 - 5 hours or so as people come and go). If you're a night owl, we've got you covered too—there's a later group that rolls in post-dinner around 7-7:30. 🌐 **Stay Connected:** Don't miss out on the latest updates and community banter! Join the BurbSec Discord and follow us on Twitter for all the behind-the-scenes action and event sneak peeks. * BurbSec Discord: [https://discord.gg/invite/VVYDZYmd2w](https://discord.gg/invite/VVYDZYmd2w) (Bridged with Slack!) * Web: [burbsec.com](http://burbsec.com/) * Twitter: [@burbsecprime](https://x.com/burbsecprime) * Mastodon: @BurbSecPrime@infosec.exchange Get ready for a night of laughs, geekiness, and unforgettable moments! See you there!",
+      "link": "https://www.meetup.com/burbsec/events/317624369/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-2ea340246342cf8a146a26b4",
+      "slug": "adede897f81809db"
+    },
+    {
       "date": "2026-12-05",
       "start": "11:00",
       "end": "14:00",
@@ -2863,6 +2888,31 @@
       "auto": true,
       "id": "evt-2eeaf4f25683cf9b5b3b9696",
       "slug": "4a5235ad704e7967"
+    },
+    {
+      "date": "2027-01-14",
+      "start": "17:00",
+      "end": "20:00",
+      "title": "BurbSec Southeast - Sponsors Welcome",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "grc",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 **Unlock the Excitement at Burbsec Southeast! 🍻🎉** Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec? Look no further—Burbsec Southeast is the place to be, and everyone is welcome! 👥 **A Community Just Like You:** We're just like you, and you'll fit right in! Whether you're passionate about infosec, love indulging in memes, enjoy a good beer, or appreciate compliance jokes (among other things), we've got you covered. Our diverse skill set ranges from novice to expert, and yes, we even dabble in paper hat making! 🎩✨ 🤝 **Connections That Matter:** At Burbsec Southeast, you'll find more than just like-minded people. You'll make valuable contacts, form genuine friendships, and expand your network of professional connections. These are the kinds of connections that come in handy when you're tackling that thorny problem at work, at home, or in the job market. 💡 **Knowledge Exchange:** Whether you're seeking answers to tough questions or ready to share your expertise, there's always someone at Burbsec Southeast who's got your back. We thrive in a collaborative atmosphere where knowledge flows freely, and camaraderie is key. 🕕 **Flexible Timing:** Don't worry about being fashionably late! People will start rolling in after work around 5 pm, and we keep the vibe going for a few hours. 🌐 **Stay Connected:** Don't miss out on the latest updates and community banter! Join the BurbSec Discord and follow us on Twitter for all the behind-the-scenes action and event sneak peeks. * BurbSec Discord: [https://discord.gg/invite/VVYDZYmd2w](https://discord.gg/invite/VVYDZYmd2w) (Bridged with Slack!) * Web: [burbsec.com](http://burbsec.com/) * Twitter:[ @burbsecSE](https://x.com/burbsecSE) * BlueSky: [@southeast.burbsec.com](https://bsky.app/profile/burbsecsoutheast.bsky.social) Get ready for a night of laughs, geekiness, and unforgettable moments! See you there!",
+      "link": "https://www.meetup.com/burbsec/events/316614479/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-352050cb1cd7ba1cbd9c4915",
+      "slug": "29ec59fb4277ff55"
     },
     {
       "date": "2026-12-09",
@@ -3038,6 +3088,31 @@
       "auto": true,
       "id": "evt-4dbcc812aa9b10b457c49857",
       "slug": "522dd0e1ce2d973f"
+    },
+    {
+      "date": "2026-12-17",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Military Spouses and Veterans - Remote Ready Careers and AI Skills",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Frequent moves, licensing hurdles and child care make it hard for military spouses to build a career, and many veterans want a career that goes where they go. AI skills travel with you. In this hands-on hour, learn to prompt AI well, pick the right AI tools for remote work and your job search, and automate repetitive tasks. Leave with a ready-to-use prompt library and the basics of using AI safely. Then network with other military spouses and veterans. 📍 Where: Join virtually at: [https://4way.im/militaryac](https://4way.im/militaryac) 🕓 Run of show: \\* 3rd Thursday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Military spouses and partners \\* Veterans and transitioning service members \\* National Guard and Reserve members \\* Military-connected job seekers planning a move 🧠 What you'll take away: \\* How to write better prompts and get better results from AI \\* Which AI tools to use for remote work and your job search \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for describing your military experience and applying to remote jobs \\* How to use AI safely: what to share, what to double-check and what to avoid 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #MilitarySpouses #Veterans #MilitarySpouseCareers #VeteranCareers #AISkillsForVeterans #AIWorkshopForMilitaryFamilies",
+      "link": "https://www.meetup.com/ac-ord/events/317657430/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-5255921f77dc6a8c9319aa6a",
+      "slug": "cc241ac91fb5b175"
     },
     {
       "date": "2026-11-26",
