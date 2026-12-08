@@ -3491,6 +3491,31 @@
       "slug": "d4ff61fb7b27b1c6"
     },
     {
+      "date": "2026-12-23",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "AI for Your First Job or Internship - Start Your Career with AI Skills",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Looking for your first job or internship? AI can help from your first application to your first day. In this hands-on hour, learn to prompt AI well, find free AI tools made for students and new grads, and automate tasks you repeat. Leave with ready-to-use prompts for reading job postings, applying and practicing interviews, and learn to use AI honestly and keep your personal data safe. Then meet other students and early-career job seekers. No work or AI experience needed. 📍 Where: Join virtually at: [https://4way.im/aiforfirstjobac](https://4way.im/aiforfirstjobac) 🕓 Run of show: \\* 4th Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* College students, including community college students \\* Recent graduates looking for their first job \\* Students searching for an internship \\* Anyone new to the job market; no work or AI experience needed 🧠 What you'll take away: \\* How to write better prompts and get better results from AI \\* Free AI tools for students and new grads \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for job postings, applications and interview practice \\* How to use AI honestly: never make up experience, and keep your personal data safe 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #AIForYourFirstJob #FirstJobSearch #InternshipSearch #AISkillsForStudents #CareerStartWithAI #AIWorkshopForNewGrads",
+      "link": "https://www.meetup.com/ac-ord/events/317657460/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-a0f6d5fd12275b4b5ae99df1",
+      "slug": "e1e1564aabfd5ab6"
+    },
+    {
       "date": "2027-01-07",
       "start": "14:00",
       "end": "17:00",
@@ -3537,6 +3562,31 @@
       "auto": true,
       "id": "evt-a69e2408583e7d3b3be88164",
       "slug": "4ab9e7d950f5fc18"
+    },
+    {
+      "date": "2027-01-13",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
+      "host": "Chicago AI, ML and Computer Vision",
+      "orgs": [
+        "aicv"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "ai",
+        "data",
+        "dev"
+      ],
+      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. This session looks at how robots are learning to take on many jobs, and what the field can learn from robots already doing one job well. **Date, Time and Location** Jan 13, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027)** **The Robot Hit Its Target and the Line Still Came In Short: What Decides Whether a Picking Robot Passes Acceptance** AI picking robots in live grocery warehouses now regularly beat their own pick-rate targets, and the line can still come in short. In this talk I share what I learned getting vision-guided picking stations through customer acceptance tests: why a 95% per-item scan rate means only about 77% of five-item orders go through untouched, how to find the one step that actually limits the line, and why the way totes are filled upstream shows up later as failed picks. The lessons apply to any vision-guided robot moving from a demo to a deployed system. Attendees leave with a short checklist for their next acceptance test. *About the Speaker* [Saad Mahboob](https://www.linkedin.com/in/saad-mahboob/) is a Senior Robotics Engineer in Stuttgart who takes AI picking robots from business case to live operation in customer warehouses. During his MSc in Robotics in London he picked online grocery orders by hand at a UK supermarket, at 220 items an hour, the same job his robots now do. **Robots in the Orchard: Lessons from a Decade of Agricultural Field Robotics** This talk will present an overview of my lab's field robotics work in apple orchards, strawberry fields, and pastures, from counting and sizing fruit before harvest to picking berries and weeding under a corn canopy. Along the way, it will highlight challenges regarding robustness and scale, as well as some of the system challenges addressed in our recent project FarmBrain, which moves heavy vision and planning jobs off the robot and onto a shared farm-wide computer. Attendees will leave with a practical picture of where agricultural robots work today and what still stands in the way. *About the Speaker* Volkan Isler is the Rajaram Family Professor of Computer Science at the University of Texas at Austin and a core member of Texas Robotics, where he leads the Robotics, Sensing and Networks lab. **From Single-Task Arms to General Purpose Robots: The Data Behind Each Leap** Ten years ago a robot did one job in one cell, and it ran on code, not data. Today a single policy can take a language instruction and attempt tasks it was never explicitly trained on, across different robot bodies. This opening session of the robotics series traces how that happened by following the data. Single-task policies learned from a few hundred demonstrations collected in one lab. Cross-embodiment datasets such as Open X-Embodiment and DROID pooled episodes from many labs and many robots. Vision-language-action models added internet-scale images and text on top of robot episodes. Each step toward generality came from a change in what the robot learned from. We will then look at where the trajectory points. The next sources of data are simulation, world models, human video, and deployed fleets, and each brings its own gaps and failure modes. As collection scales, the hard problem shifts from getting data to knowing what is in it. We will open DROID in Voxel51 to show what that looks like in practice: what a general purpose policy has actually seen, and what it still needs to see. *About the Speaker* [Dan Gural](https://www.linkedin.com/in/daniel-gural/) leads technical partnerships at Voxel51, where he's building the Physical AI Workbench, a platform that connects real-world sensor data with realistic simulation to help engineers better understand, validate, and improve their perception systems. **Faster Physical AI Development with CoreWeave** Building robots and autonomous systems means training on huge multimodal datasets, running simulation at scale, and iterating on models quickly. In this short session, CoreWeave's Head of Physical AI shares how teams are building their physical AI infrastructure today, where the bottlenecks are, and what is coming next to make it easier to go from data to deployed models. *About the Speaker* [Justin Hodges](https://www.linkedin.com/in/justin-hodges-ph-d-3432a58b/), Ph.D. is Head of Physical AI at CoreWeave, where he works with robotics and autonomous systems teams to build and scale the infrastructure behind their models.",
+      "link": "https://www.meetup.com/chicago-ai-machine-learning-data-science/events/317750294/",
+      "feed": "aicv",
+      "auto": true,
+      "id": "evt-aa8b12c2446f96f4e8694b84",
+      "slug": "d3b784c6cc29b2b3"
     },
     {
       "date": "2026-12-10",
@@ -3884,6 +3934,29 @@
       "auto": true,
       "id": "evt-eb49134fb8ee834d954fc3f9",
       "slug": "feb55509c79cbb20"
+    },
+    {
+      "date": "2027-01-12",
+      "start": "17:30",
+      "end": "20:00",
+      "title": "Digital Delivery Chicago January Meetup",
+      "host": "Digital Delivery Chicago",
+      "orgs": [
+        "jschi"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "dev"
+      ],
+      "desc": "Digital Delivery Chicago **We're searching for speakers for our upcoming events! Have a great talk idea? Email Heather at heather@bitovi.com.** \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- If you're interested in speaking at an upcoming meetup, please email me at heather@bitovi.com.",
+      "link": "https://www.meetup.com/js-chi/events/317751171/",
+      "feed": "jschi",
+      "auto": true,
+      "id": "evt-eeab0bb085297c720e308cc3",
+      "slug": "191e2708e65e9db1"
     },
     {
       "date": "2026-12-10",
