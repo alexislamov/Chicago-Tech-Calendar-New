@@ -2533,7 +2533,7 @@
         "dev",
         "ai"
       ],
-      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Give a technical talk! Watch a technical talk! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: [https://luma.com/h2m5sr2c](https://luma.com/h2m5sr2c) The venue has a capacity limit. **Talks** * Arslan Bek: XPOS - the tunneling service * Merten van Gerven: Developing multi-repo Go projects with AI - An agent-driven closed-loop workflow **Schedule** * 6:00: Arrive and chat * 6:30: Lightning talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15). [Here](https://youtube.com/playlist?list=PLRa2TeEehiOE) are the videos from the last meetup.",
+      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Give a technical talk! Watch a technical talk! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: [https://luma.com/h2m5sr2c](https://luma.com/h2m5sr2c) The venue has a capacity limit. **Talks** * Arslan Bek: XPOS - the tunneling service * Merten van Gerven: Developing multi-repo Go projects with AI - An agent-driven closed-loop workflow **Schedule** * 6:00: Arrive and chat * 6:30: Lightning talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15). Here are the videos from the last meetup: https://youtube.com/playlist?list=PLRa2TeEehiOE",
       "link": "https://www.meetup.com/chicagogo/events/317276584/",
       "feed": "chicagogo",
       "auto": true,
@@ -3138,6 +3138,31 @@
       "auto": true,
       "id": "evt-5255921f77dc6a8c9319aa6a",
       "slug": "cc241ac91fb5b175"
+    },
+    {
+      "date": "2026-12-18",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "Womxn In Tech: Holiday Party!",
+      "host": "Chicago Women Developers",
+      "orgs": [
+        "womendevs"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "dev",
+        "career",
+        "startup"
+      ],
+      "desc": "Chicago Women Developers Let's wrap up the year together! Join Womxn Built for a relaxed holiday gathering celebrating women and gender non-conforming people in technology. Whether you're an experienced engineer, a founder, a student, or just beginning your journey into tech, we'd love to have you join us. Come meet new people, reconnect with familiar faces, share your experiences from 2026, and talk about what you're excited to build in 2027. **What to expect:** * Casual networking and meaningful conversations * A celebration of our accomplishments, big and small * Conversations about technology, careers, and entrepreneurship * New friendships and potential collaborations * A warm, welcoming, festive atmosphere No technical experience or preparation is required. Come as you are! Our goal is to create a supportive community where womxn can learn, build, and grow together. Let's end the year in good company and enter 2027 with a stronger community. If you are able to, bring a snack to share! We look forward to celebrating with you! ❤️ \\- Devina & Palak Womxn Built Leaders",
+      "link": "https://www.meetup.com/womandevelopers/events/317727762/",
+      "feed": "womendevs",
+      "auto": true,
+      "id": "evt-67b2640595eafb1a26938221",
+      "slug": "bab8513f4a899b8a"
     },
     {
       "date": "2026-11-26",
