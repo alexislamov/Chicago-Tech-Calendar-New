@@ -2533,7 +2533,7 @@
         "dev",
         "ai"
       ],
-      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Give a technical talk! Watch a technical talk! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: [https://luma.com/h2m5sr2c](https://luma.com/h2m5sr2c) The venue has a capacity limit. **Talks** * Arslan Bek: XPOS - the tunneling service * Merten van Gerven: Developing multi-repo Go projects with AI - An agent-driven closed-loop workflow **Schedule** * 6:00: Arrive and chat * 6:30: Lightning talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15). Here are the videos from the last meetup: https://youtube.com/playlist?list=PLRa2TeEehiOE",
+      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Give a technical talk! Watch a technical talk! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: [https://luma.com/h2m5sr2c](https://luma.com/h2m5sr2c) The venue has a capacity limit. **Talks** * Arslan Bek: XPOS - the tunneling service * Merten van Gerven: Developing multi-repo Go projects with AI - An agent-driven closed-loop workflow **Schedule** * 6:00: Arrive and chat * 6:30: Technical talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15). Here are the videos from the last meetup: https://youtube.com/playlist?list=PLRa2TeEehiOE",
       "link": "https://www.meetup.com/chicagogo/events/317276584/",
       "feed": "chicagogo",
       "auto": true,
@@ -3639,6 +3639,31 @@
       "endDate": "2027-03-19",
       "id": "evt-b210a6c423cfc28a21d746ad",
       "slug": "e996789286db7442"
+    },
+    {
+      "date": "2027-02-04",
+      "start": "08:00",
+      "end": "20:00",
+      "title": "Chicago AWS at ChiBrrCon Conference",
+      "host": "AWS Chicago",
+      "orgs": [
+        "awschicago"
+      ],
+      "type": "Conference",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "sec",
+        "lead"
+      ],
+      "desc": "AWS Chicago User Group ChiBrrCon is a privately funded, not-for-profit, charitable organization established for information security and technology focused individuals. Building on years of hosting in-house conferences to help address tight corporate training budgets, ChiBrrCon was founded by corporate information security leaders and sponsored by their respective organizations in 2020. ChiBrrCon is hosted and taught by information security and technology professionals from the Chicagoland Area with special guest speakers from around the world. Learn more: [chibrrcon.com/about-us/](https://chibrrcon.com/about-us/) **When**: ChiBrrCon 2027 will be on Thursday February 4, 2027 **Where**: Thursday February 4, 2027 at the UIC Dorin Forum **How**: Purchase tickets at [chibrrcon2027.sched.com/registration](https://chibrrcon2027.sched.com/registration) **Bonus**: The Call For Papers is open NOW through 15 Dec 2026! Submit [here](https://cfp.sched.com/speaker/9v6Ejb3zhQ/event).",
+      "link": "https://www.meetup.com/aws-chicago/events/317767011/",
+      "feed": "awschicago",
+      "auto": true,
+      "id": "evt-b356d1386f2fef613a7ee9e1",
+      "slug": "8d619ad5c1f23c41"
     },
     {
       "date": "2026-11-24",
