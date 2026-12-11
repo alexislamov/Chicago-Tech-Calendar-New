@@ -2690,6 +2690,31 @@
     },
     {
       "date": "2027-01-14",
+      "start": "18:00",
+      "end": "23:59",
+      "title": "BurbSec Pilsen - Sponsors Wanted!",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "grc",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 **Unlock the Excitement at Burbsec!** 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec? Look no further—Burbsec East is the place to be, and everyone is welcome! We have **NO DUES, NO PRESENTATIONS, and NO PUSHY SALESPEOPLE OR RECRUITERS!** 👥 **A Community Just Like You:** We're just like you, and you'll fit right in! Whether you're passionate about infosec, love indulging in memes, enjoy a good beer, or appreciate compliance jokes (among other things), we've got you covered. Our diverse skill set ranges from novice to expert, and yes, we even dabble in paper hat making! 🎩✨ 🤝 **Connections That Matter:** At Burbsec East, you'll find more than just like-minded people. You'll make valuable contacts, form genuine friendships, and expand your network of professional connections. These are the kinds of connections that come in handy when you're tackling that thorny problem at work, at home, or in the job market. 💡 **Knowledge Exchange:** Whether you're seeking answers to tough questions or ready to share your expertise, there's always someone at Burbsec East who's got your back. We thrive in a collaborative atmosphere where knowledge flows freely, and camaraderie is key. 🕕 **Flexible Timing:** Don't worry about being fashionably late! People will start rolling in after work around 6 pm, and we keep the vibe going until we're done (generally 4-6 hours) 🌐 **Stay Connected:** Don't miss out on the latest updates and community banter! Join the BurbSec Discord and follow us on Twitter for all the behind-the-scenes action and event sneak peeks. **Information Superhighway World Wide Web Presence:** Discord: ([https://discord.gg/zfkTdnTf](https://discord.gg/zfkTdnTf)) Web: ([http://burbsec.com/](http://burbsec.com/)) Twitter: [@burbsecpilsen](https://x.com/BurbSecPilsen) BlueSky:[ @burbsecpilsen](https://bsky.app/profile/burbsecpilsen.bsky.social)",
+      "link": "https://www.meetup.com/burbsec/events/316727062/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-094692d5d27ea8b21b59085e",
+      "slug": "43b82694432ea4a6"
+    },
+    {
+      "date": "2027-01-14",
       "start": "11:00",
       "end": "13:00",
       "title": "Jan 14 - MCP, Agents and Skills Meetup",
@@ -3283,7 +3308,7 @@
         "data",
         "dev"
       ],
-      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robot brains and models. **Date, Time and Location** Feb 10, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027)** **Physical AI That Adapts** Every vision model is trained on a snapshot of the world, but robots are deployed into one that keeps changing: lighting shifts, friction drifts, objects move, actuators wear. Today the fix is a slow loop of collecting new data, retraining, validating and redeploying, which can take weeks or months. In this talk, we show how Lazy Dynamics’ LazyInfer closes that gap by treating perception, parameter learning and control as one Bayesian inference problem that runs on the device, inside the control loop. *About the Speaker* [Bart van Erp](https://www.linkedin.com/in/bart-van-erp/) is CTO at Lazy Dynamics. He has a background in Electrical Engineering and a PhD in the field of probabilistic machine learning. **Robotic World Models: Cloud Versus On-Edge** Cloud-hosted robotic world models can draw on substantial compute, while on-edge models promise local, low-latency inference; choosing between them depends on the reliability of their predictions. We examine this question through a from-scratch, gradient-verified reproduction of the proprioceptive Robotic World Model for ANYmal D, using recorded robot trajectories and CPU resources. Autoregressive training reproduces the model's long-horizon advantage over teacher forcing, while ensemble disagreement tracks the ordering of prediction errors but substantially underestimates their magnitude. On the released checkpoint's training episodes, disagreement is 33.4 times smaller than realized error at the method's 100-step rollout horizon, making it a useful ranking signal but not a calibrated error bar. *About the Speaker* Joyjeet Singh is an independent researcher in physics-informed machine learning and the sole author of three arXiv preprints on implicit-reasoning models, world-model reproducibility, and the planning objectives used over learned latent dynamics. **Faster Physical AI Development with CoreWeave** Robot brains are getting bigger. Vision language action models, world models and foundation policies all demand large training runs, fast experimentation and serving that keeps up with real robots. In this session, Narendra Kumar Vadapalli, Senior Specialist Field Engineer at CoreWeave, walks through how physical AI teams are building the infrastructure behind these models today. Drawing on his work helping customers design and scale AI platforms on Kubernetes, he will cover how teams organize multimodal training data, run distributed training and simulation side by side, and move models from experiment to deployment without rebuilding their stack each time. Attendees will leave with practical patterns for scaling robot learning workloads and a look at what is coming next. *About the Speaker* [Narendra Kumar Vadapalli](https://www.linkedin.com/in/narenandu/) is a Senior Specialist Field Engineer at CoreWeave, where he has helped customers design and scale AI infrastructure since 2024. **Robot Brains and Models with Voxel51** *About the Speaker* [Brent Griffin](https://www.linkedin.com/in/brent-griffin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51, specializing in low-cost learning on unstructured data at scale. He previously built and led the perception group at Agility Robotics and was an assistant research scientist at the University of Michigan, working at the intersection of computer vision, control, and robot learning.",
+      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robot brains and models. **Date, Time and Location** Feb 10, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027)** **Physical AI That Adapts** Every vision model is trained on a snapshot of the world, but robots are deployed into one that keeps changing: lighting shifts, friction drifts, objects move, actuators wear. Today the fix is a slow loop of collecting new data, retraining, validating and redeploying, which can take weeks or months. In this talk, we show how Lazy Dynamics’ LazyInfer closes that gap by treating perception, parameter learning and control as one Bayesian inference problem that runs on the device, inside the control loop. *About the Speaker* [Bart van Erp](https://www.linkedin.com/in/bart-van-erp/) is CTO at Lazy Dynamics. He has a background in Electrical Engineering and a PhD in the field of probabilistic machine learning. **Robotic World Models: Cloud Versus On-Edge** Cloud-hosted robotic world models can draw on substantial compute, while on-edge models promise local, low-latency inference; choosing between them depends on the reliability of their predictions. We examine this question through a from-scratch, gradient-verified reproduction of the proprioceptive Robotic World Model for ANYmal D, using recorded robot trajectories and CPU resources. Autoregressive training reproduces the model's long-horizon advantage over teacher forcing, while ensemble disagreement tracks the ordering of prediction errors but substantially underestimates their magnitude. On the released checkpoint's training episodes, disagreement is 33.4 times smaller than realized error at the method's 100-step rollout horizon, making it a useful ranking signal but not a calibrated error bar. *About the Speaker* Joyjeet Singh is an independent researcher in physics-informed machine learning and the sole author of three arXiv preprints on implicit-reasoning models, world-model reproducibility, and the planning objectives used over learned latent dynamics. **Faster Physical AI Development with CoreWeave** Robot brains are getting bigger. Vision language action models, world models and foundation policies all demand large training runs, fast experimentation and serving that keeps up with real robots. In this session, Narendra Kumar Vadapalli, Senior Specialist Field Engineer at CoreWeave, walks through how physical AI teams are building the infrastructure behind these models today. Drawing on his work helping customers design and scale AI platforms on Kubernetes, he will cover how teams organize multimodal training data, run distributed training and simulation side by side, and move models from experiment to deployment without rebuilding their stack each time. Attendees will leave with practical patterns for scaling robot learning workloads and a look at what is coming next. *About the Speaker* [Narendra Kumar Vadapalli](https://www.linkedin.com/in/narenandu/) is a Senior Specialist Field Engineer at CoreWeave, where he has helped customers design and scale AI infrastructure since 2024. **Better Lucky than Good: How to Plan Robot Data Collection for Imitation Learning Before the First Demo** Robot algorithms used to be built by teams of specialists engineering each module. Now, with imitation learning, one developer can teach a robot a skill from demonstrations, making training data the new currency in robotics. But data is expensive: DROID took 50 people a year to collect. So which scenes should you collect? Using a low-cost SO-101 arm and Voxel51, I'll show how the right data turns a failing policy into a working one. Then I'll share a surprising result: across simulated and real robot tasks, random scene selection outperforms most structured collection strategies. I'll explain why with three simple diagnostics you can compute before recording a single demonstration, and show two stochastic modifications that let structured strategies match or beat random at the same budget. *About the Speaker* [Brent Griffin](https://www.linkedin.com/in/brent-griffin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51 specializing in low-cost ML for Physical AI. Previously, he was the Perception Lead at Agility Robotics and an assistant research scientist at the University of Michigan conducting research at the intersection of computer vision, control, and robot learning.",
       "link": "https://www.meetup.com/chicago-ai-machine-learning-data-science/events/317518776/",
       "feed": "aicv",
       "auto": true,
@@ -3415,6 +3440,30 @@
       "auto": true,
       "id": "evt-913a584c0de7bc0604525e52",
       "slug": "c10e22fced3b8ebb"
+    },
+    {
+      "date": "2027-01-14",
+      "start": "18:00",
+      "end": "21:00",
+      "title": "Burbsec North - Sponsors Welcome",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events BurbSec North is the Northern Suburb offshoot of the famous Chicagoland BurbSec meetups. Information Security enthusiasts of all skill and career levels are welcome to join us for a few beers and complaints about work (or the lack thereof)! We average about 10-15 attendees each month, many of whom have been coming for years! Our location offers excellent beers as well as a full pub menu! Finally, don't forget to join the BurbSec chat servers! Our Discord service is very active. BurbSec Discord: ([https://discord.gg/VVYDZYmd2w](https://discord.gg/VVYDZYmd2w)) Bluesky: @north.burbsec.com Mastodon: @BurbSecNorth@infosec.exchange Twitter: ([https://twitter.com/burbsecnorth](https://twitter.com/burbsecnorth))",
+      "link": "https://www.meetup.com/burbsec/events/cpqmttykccbsb/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-931548268cb64faf12c3e0cd",
+      "slug": "0e2114046e25bc48"
     },
     {
       "date": "2026-12-11",
@@ -3658,7 +3707,7 @@
         "sec",
         "lead"
       ],
-      "desc": "AWS Chicago User Group ChiBrrCon is a privately funded, not-for-profit, charitable organization established for information security and technology focused individuals. Building on years of hosting in-house conferences to help address tight corporate training budgets, ChiBrrCon was founded by corporate information security leaders and sponsored by their respective organizations in 2020. ChiBrrCon is hosted and taught by information security and technology professionals from the Chicagoland Area with special guest speakers from around the world. Learn more: [chibrrcon.com/about-us/](https://chibrrcon.com/about-us/) **When**: ChiBrrCon 2027 will be on Thursday February 4, 2027 **Where**: Thursday February 4, 2027 at the UIC Dorin Forum **How**: Purchase tickets at [chibrrcon2027.sched.com/registration](https://chibrrcon2027.sched.com/registration) **Bonus**: The Call For Papers is open NOW through 15 Dec 2026! Submit [here](https://cfp.sched.com/speaker/9v6Ejb3zhQ/event).",
+      "desc": "AWS Chicago User Group Purchase tickets directly at [chibrrcon2027.sched.com/registration](https://chibrrcon2027.sched.com/registration) ChiBrrCon is a privately funded, not-for-profit, charitable organization established for information security and technology focused individuals. Building on years of hosting in-house conferences to help address tight corporate training budgets, ChiBrrCon was founded by corporate information security leaders and sponsored by their respective organizations in 2020. ChiBrrCon is hosted and taught by information security and technology professionals from the Chicagoland Area with special guest speakers from around the world. Learn more: [chibrrcon.com/about-us/](https://chibrrcon.com/about-us/) **When**: ChiBrrCon 2027 will be on Thursday February 4, 2027 **Where**: Thursday February 4, 2027 at the UIC Dorin Forum **How**: Purchase tickets at [chibrrcon2027.sched.com/registration](https://chibrrcon2027.sched.com/registration) **Bonus**: The Call For Papers is open NOW through 15 Dec 2026! Submit [here](https://cfp.sched.com/speaker/9v6Ejb3zhQ/event).",
       "link": "https://www.meetup.com/aws-chicago/events/317767011/",
       "feed": "awschicago",
       "auto": true,
@@ -3739,6 +3788,31 @@
       "auto": true,
       "id": "evt-bb3db16e9d7a488306a21d1c",
       "slug": "17c9b995f1cf5980"
+    },
+    {
+      "date": "2027-01-14",
+      "start": "18:00",
+      "end": "21:00",
+      "title": "Burbsec South - Sponsor Wanted",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "grc",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 **Unlock the Excitement at Burbsec South! 🍻🎉** Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec? Look no further—Burbsec South is the place to be, and everyone is welcome! 👥 **A Community Just Like You:** We're just like you, and you'll fit right in! Whether you're passionate about infosec, love indulging in memes, enjoy a good beer, or appreciate compliance jokes (among other things), we've got you covered. Our diverse skill set ranges from novice to expert, and yes, we even dabble in paper hat making! 🎩✨ 🤝 **Connections That Matter:** At Burbsec South, you'll find more than just like-minded people. You'll make valuable contacts, form genuine friendships, and expand your network of professional connections. These are the kinds of connections that come in handy when you're tackling that thorny problem at work, at home, or in the job market. 💡 **Knowledge Exchange:** Whether you're seeking answers to tough questions or ready to share your expertise, there's always someone at Burbsec South who's got your back. We thrive in a collaborative atmosphere where knowledge flows freely, and camaraderie is key. 🕕 **Flexible Timing:** Don't worry about being fashionably late! People will start rolling in after work around 6 pm, and we keep the vibe going for a couple of hours, then a small group often heads out to another local pub for further shenanigans. 🌐 **Stay Connected:** Don't miss out on the latest updates and community banter! Join the BurbSec Discord and follow us on Twitter for all the behind-the-scenes action and event sneak peeks. * BurbSec Discord: [https://discord.gg/invite/VVYDZYmd2w](https://discord.gg/invite/VVYDZYmd2w) (Bridged with Slack!) * Web: [burbsec.com](http://burbsec.com/) * Twitter: [@burbsecsouth](https://x.com/burbsecsouth) * Mastodon: [@BurbSecSouth@infosec.exchange](https://infosec.exchange/deck/@burbsecsouth) Get ready for a night of laughs, geekiness, and unforgettable moments! See you there!",
+      "link": "https://www.meetup.com/burbsec/events/317640062/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-bc983a86ff9fc0b759de86eb",
+      "slug": "02d0caa3af350a52"
     },
     {
       "date": "2026-12-24",
