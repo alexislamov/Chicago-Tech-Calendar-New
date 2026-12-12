@@ -2664,6 +2664,31 @@
       "slug": "9463db6b9947cedc"
     },
     {
+      "date": "2027-01-06",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Build Your First AI Agent - A Hands-On, No-Code Introduction",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Workshop",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "dev"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Everyone is talking about AI agents, but most people haven't built one yet. In this hands-on hour, learn how to give AI clear instructions, pick the right no-code tools (like custom GPTs, Gemini Gems, Claude Projects or Copilot) and build your first agent. Leave with a ready-to-use prompt library and know what never to give an agent. No coding needed. We start with a 5-minute warm-up so everyone keeps up. 📍 Where: Join virtually at: [https://4way.im/buildaiagentac](https://4way.im/buildaiagentac) 🕓 Run of show: \\* 1st Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Operations, project and program managers \\* Administrative and executive assistants \\* Anyone in any role who repeats the same tasks every week \\* Team leads who want to automate recurring work for their team 🧠 What you'll take away: \\* How to tell AI what to do clearly \\* Which no-code tools to use, and when \\* How to automate tasks you repeat and build your first agent \\* Ready-to-use prompts for status reports, meeting notes and sorting your inbox \\* How to use AI safely: what never to share with an agent 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #BuildYourFirstAIAgent #NoCodeAIAgents #AIAgentsForBeginners #AIAutomationForTeams #PromptingForAIAgents #NoCodeAIWorkshop",
+      "link": "https://www.meetup.com/ac-ord/events/hpjfcvykccbjb/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-009e008fe41807d504b37a3c",
+      "slug": "c00076ae73cff92d"
+    },
+    {
       "date": "2026-12-15",
       "start": "11:00",
       "end": "13:00",
@@ -2787,6 +2812,31 @@
       "auto": true,
       "id": "evt-166fdbd3a717a4a7ad260165",
       "slug": "fb299fb0369ce3ff"
+    },
+    {
+      "date": "2027-01-21",
+      "start": "18:00",
+      "end": "21:00",
+      "title": "BurbSec West - Sponsors Wanted!",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "grc",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 **Unlock the Excitement at Burbsec West!** 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec? Look no further—Burbsec West is the place to be, and everyone is welcome! We have **NO DUES, NO PRESENTATIONS, and NO PUSHY SALESPEOPLE OR RECRUITERS!** 👥 **A Community Just Like You:** We're just like you, and you'll fit right in! Whether you're passionate about infosec, love indulging in memes, enjoy a good beer, or appreciate compliance jokes (among other things), we've got you covered. Our diverse skill set ranges from novice to expert, and yes, we even dabble in paper hat making! 🎩✨ 🤝 **Connections That Matter:** At Burbsec West, you'll find more than just like-minded people. You'll make valuable contacts, form genuine friendships, and expand your network of professional connections. These are the kinds of connections that come in handy when you're tackling that thorny problem at work, at home, or in the job market. 💡 **Knowledge Exchange:** Whether you're seeking answers to tough questions or ready to share your expertise, there's always someone at Burbsec West who's got your back. We thrive in a collaborative atmosphere where knowledge flows freely, and camaraderie is key. 🕕 **Flexible Timing:** Don't worry about being fashionably late! People will start rolling in after work around 6 pm, and we keep the vibe going until around 8. Later if the weather is nice and we're on the patio! 🌐 **Stay Connected:** Don't miss out on the latest updates and community banter! Join the BurbSec Discord and follow us on Twitter for all the behind-the-scenes action and event sneak peeks. * BurbSec Discord: [https://discord.gg/invite/VVYDZYmd2w](https://discord.gg/invite/VVYDZYmd2w) (Bridged with Slack!) * Web: [burbsec.com](http://burbsec.com/) * Twitter: [@burbsecwest](https://x.com/burbsecwest) * Mastodon: @BurbSecWest@infosec.exchange Get ready for a night of laughs, geekiness, and unforgettable moments! See you there!",
+      "link": "https://www.meetup.com/burbsec/events/dqqqxtykccbcc/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-2147bae6b0bff3f97ff70eb2",
+      "slug": "9d5d89dc7590d450"
     },
     {
       "date": "2026-12-01",
@@ -3057,7 +3107,7 @@
         "grc",
         "data"
       ],
-      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us at Relativity's offices in downtown Chicago on February 18th for the Chicago AI, ML, and Computer Vision Meetup. **[Register to reserve your spot.](https://voxel51.com/events/chicago-ai-ml-and-computer-vision-meetup-february-18-2027)** **Date, Time and Location** Feb 18, 2027 5:30 PM - 8:30 PM CST Relativity 231 S LaSalle St, Chicago, IL 60604 The evening opens with networking, food, and drinks, followed by talks from experts on cutting-edge topics across AI, ML, and computer vision. Space is limited, so register early. ***Note:*** *Our hosts, Relativity, will require an NDA to be signed by attendees in the event confidential information or trade secrets are accidentally revealed during the event.* Talks will include: **From Traces to Trust: Building Continuous Evaluations for Agentic AI** As AI systems evolve from simple chat experiences into complex, multi-step agents, evaluating quality becomes increasingly challenging. In data-sensitive and highly governed environments, teams must balance innovation with reliability, safety, and compliance requirements. This talk explores practical approaches for building continuous evaluation capabilities using production signals, testing frameworks, and automated feedback loops. We'll discuss lessons learned operationalizing evaluations at scale and how evaluation-driven development can help teams build more trustworthy AI systems. Attendees will leave with patterns they can apply to their own AI platforms and products. *About the Speaker* [Sanmeet Kanhere](https://www.linkedin.com/in/sanmeetk/) is a Senior Manager of AI Engineering at Relativity, where he leads teams responsible for AI Platform, MLOps, LLMOps, and evaluation capabilities that support enterprise AI applications. **HockeyAi and use of Triplett Loss algo to re-id tracked players.** resentation reviews work done with Voxel51 as part of Capstone Project at the University of Michigan Applied Data Science Masters Program. The goal of the project is to track a player with the correct identity through 1 full period of play. Voxel51 very instrumental in helping me to organize film, create a data base of 8400 player images, and validating those images. In the presentation I will demonstrate how I was able to use Voxel51 to run experiments on film tracking the player and keypoint landmarks on the ice and the homography used to convert pixel coordinates into geographic coordinates on the playing surface. *About the Speaker* [Eric Winiecke](https://www.linkedin.com/in/eric-winiecke-344475a?utm_source=share_via&utm_-content=profile&utm_medium=member_ios) is a recent graduate of the Applied Data Science Masters Program at the University of Michigan. In addition to his intersts in AI computer vision, he currently works as a technical business analyst at LSEG Data & Analytics.",
+      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us at Relativity's offices in downtown Chicago on February 18th for the Chicago AI, ML, and Computer Vision Meetup. **[Register to reserve your spot.](https://voxel51.com/events/chicago-ai-ml-and-computer-vision-meetup-february-18-2027)** **Date, Time and Location** Feb 18, 2027 5:30 PM - 8:30 PM CST Relativity 231 S LaSalle St, Chicago, IL 60604 The evening opens with networking, food, and drinks, followed by talks from experts on cutting-edge topics across AI, ML, and computer vision. Space is limited, so register early. ***Note:*** *Our hosts, Relativity, will require an NDA to be signed by attendees in the event confidential information or trade secrets are accidentally revealed during the event.* Talks will include: **From Traces to Trust: Building Continuous Evaluations for Agentic AI** As AI systems evolve from simple chat experiences into complex, multi-step agents, evaluating quality becomes increasingly challenging. In data-sensitive and highly governed environments, teams must balance innovation with reliability, safety, and compliance requirements. This talk explores practical approaches for building continuous evaluation capabilities using production signals, testing frameworks, and automated feedback loops. We'll discuss lessons learned operationalizing evaluations at scale and how evaluation-driven development can help teams build more trustworthy AI systems. Attendees will leave with patterns they can apply to their own AI platforms and products. *About the Speaker* [Sanmeet Kanhere](https://www.linkedin.com/in/sanmeetk/) is a Senior Manager of AI Engineering at Relativity, where he leads teams responsible for AI Platform, MLOps, LLMOps, and evaluation capabilities that support enterprise AI applications. **HockeyAi and use of Triplett Loss algo to re-id tracked players.** resentation reviews work done with Voxel51 as part of Capstone Project at the University of Michigan Applied Data Science Masters Program. The goal of the project is to track a player with the correct identity through 1 full period of play. Voxel51 very instrumental in helping me to organize film, create a data base of 8400 player images, and validating those images. In the presentation I will demonstrate how I was able to use Voxel51 to run experiments on film tracking the player and keypoint landmarks on the ice and the homography used to convert pixel coordinates into geographic coordinates on the playing surface. *About the Speaker* [Eric Winiecke](https://www.linkedin.com/in/eric-winiecke-344475a?utm_source=share_via&utm_-content=profile&utm_medium=member_ios) is a recent graduate of the Applied Data Science Masters Program at the University of Michigan. In addition to his intersts in AI computer vision, he currently works as a technical business analyst at LSEG Data & Analytics. **Train a Microduck Policy. Then Fix the Data.** What can a tiny walking robot learn from its own recorded trials? I’ll use a coding agent and Voxel51 to make Microduck footage searchable, then train a small policy to predict the robot’s next action from recorded observations and commands. We’ll review its biggest errors alongside the original footage, curate the training data, and compare both policies on the same held-out trials. The goal is to use that first model to decide what to record next. *About the Speaker* [Adonai Vera](https://www.linkedin.com/in/adonai-vera/) is a Machine Learning Engineer and DevRel at Voxel51 with over 7 years of experience building computer vision and machine learning models using TensorFlow, Docker, and OpenCV.",
       "link": "https://www.meetup.com/chicago-ai-machine-learning-data-science/events/317663909/",
       "feed": "aicv",
       "auto": true,
@@ -4038,7 +4088,7 @@
       "date": "2027-01-12",
       "start": "17:30",
       "end": "20:00",
-      "title": "Digital Delivery Chicago January Meetup",
+      "title": "Keep your app alive after you die",
       "host": "Digital Delivery Chicago",
       "orgs": [
         "jschi"
@@ -4048,9 +4098,10 @@
       "area": "",
       "mode": "In person",
       "topics": [
-        "dev"
+        "dev",
+        "data"
       ],
-      "desc": "Digital Delivery Chicago **We're searching for speakers for our upcoming events! Have a great talk idea? Email Heather at heather@bitovi.com.** \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- If you're interested in speaking at an upcoming meetup, please email me at heather@bitovi.com.",
+      "desc": "Digital Delivery Chicago **📌 Keep your app alive after you die with James Carnley** You shipped an app. Now imagine you vanish tomorrow. Does your app die with you? I'll publish a JavaScript frontend to IPFS, pull the plug on the original host, and bring the same app back from a copy someone else is hosting. Then we'll talk about keeping your data alive too, with shared schemas and database exports so anyone can run their own copy and keep the lights on. \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- If you're interested in speaking at an upcoming meetup, please email me at heather@bitovi.com.",
       "link": "https://www.meetup.com/js-chi/events/317751171/",
       "feed": "jschi",
       "auto": true,
