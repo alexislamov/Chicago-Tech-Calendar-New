@@ -4158,6 +4158,31 @@
       "slug": "10c823957c80d6e4"
     },
     {
+      "date": "2027-01-09",
+      "start": "13:00",
+      "end": "14:00",
+      "title": "Info Session on Mentor-Led Data Science Internship Program",
+      "host": "AI Professionals Chicago",
+      "orgs": [
+        "aipros"
+      ],
+      "type": "Talk",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "ai",
+        "data",
+        "dev"
+      ],
+      "desc": "AI Professionals Chicago Please register using the zoom link to get a reminder: https://us02web.zoom.us/webinar/register/8617335660229/WN_IdT2pLwJQjWrXxRXrhUl1A Attention all aspiring data scientists! Magnimind Academy has one-of-its-kind mentorship and internship program for students lacking a portfolio but having the fundamentals. This fifteen-week boot camp is designed to provide you with: -Real industry projects -Expert data scientists -Project-based intensive training -Mock interviews -Resume polish -Post-interview feedback We will be hosting an information session to discuss the program in more detail. Whether you're a recent graduate or looking to transition into the field, this program is perfect for those who are serious about a career in data science. Join us to learn more about this exciting program and get your questions answered. RSVP now to reserve your spot! Agenda: (PDT) 11:00 am - 11:05 am Arrival and socializing and Opening (PDT) 11:05 am - 12:00 pm \"Info Session on Mentor-Led Data Science Internship Program\" (PDT) 12:00 pm - 12:10 pm Q&A About Dr. Murat Baday: Dr. Baday is the co-founder of Magnimind Academy. He is passionate about everything related to data science, education, and entrepreneurship. He received a biophysics PhD from the University of Illinois and continued his studies at Stanford Univ as a Postdoc. He has published several papers and patents and he is the co-founder of several biotechs and AI startups. About Dr. Yasin Ceran: Yasin Ceran is passionate about all things data and holds a vast experience in data analysis, mathematical modeling and Apache Spark, and in SQL, Python and R. He is currently an associate professor at KAIST, South Korea, as well as teaching at San Jose State University at the heart of Silicon Valley. Yasin has worked rigorously on an array of data-related projects encompassing data mining, statistics, modeling, and is dedicated to sharing his experience and expertise with learners. Please register using the zoom link to get a reminder: https://us02web.zoom.us/webinar/register/8617335660229/WN_IdT2pLwJQjWrXxRXrhUl1A",
+      "link": "https://www.meetup.com/ai-professionals-chicago/events/317815674/",
+      "feed": "aipros",
+      "auto": true,
+      "id": "evt-ff63b8a88aaf705631cca8db",
+      "slug": "c463a19350ff6022"
+    },
+    {
       "date": "2026-12-02",
       "start": "11:00",
       "end": "13:00",
