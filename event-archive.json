@@ -3015,6 +3015,31 @@
       "slug": "664a45794bbb36be"
     },
     {
+      "date": "2027-01-07",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Relaunch Your Career - AI Skills and Networking After a Career Break",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Networking",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. You stepped away for caregiving, family, health or life, and you're ready to relaunch. Your experience didn't expire, but the tools at work have changed, especially AI. In this hands-on hour, catch up fast: learn to prompt AI well, pick the right AI tools and automate repetitive tasks. Leave with a ready-to-use prompt library and the basics of using AI safely. Then connect with other relaunchers in small-group intros. 📍 Where: Join virtually at: [https://4way.im/relaunchac](https://4way.im/relaunchac) 🕓 Run of show: \\* 1st Thursday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Professionals relaunching after a career break of any length \\* Parents and caregivers returning to work \\* Relaunchers considering a change of field \\* Anyone planning a return in the next 6–12 months 🧠 What you'll take away: \\* How to write better prompts and get better results from AI \\* Which AI tools teams use at work today, and when to use each \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for your relaunch and your first weeks back \\* How to use AI safely: what to share, what to double-check and what to avoid 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #RelaunchYourCareer #ReturnToWork #CareerRelaunchWithAI #AISkillsForReturners #NetworkingAfterACareerBreak #AIWorkshopForRelaunchers",
+      "link": "https://www.meetup.com/ac-ord/events/qvwfcvykccbkb/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-37e22dc8162958ec7a2e4c12",
+      "slug": "b5e9b9850e07ac24"
+    },
+    {
       "date": "2026-12-09",
       "start": "17:00",
       "end": "19:00",
@@ -3358,7 +3383,7 @@
         "data",
         "dev"
       ],
-      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robot brains and models. **Date, Time and Location** Feb 10, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027)** **Robotic World Models: Cloud Versus On-Edge** Cloud-hosted robotic world models can draw on substantial compute, while on-edge models promise local, low-latency inference; choosing between them depends on the reliability of their predictions. We examine this question through a from-scratch, gradient-verified reproduction of the proprioceptive Robotic World Model for ANYmal D, using recorded robot trajectories and CPU resources. Autoregressive training reproduces the model's long-horizon advantage over teacher forcing, while ensemble disagreement tracks the ordering of prediction errors but substantially underestimates their magnitude. On the released checkpoint's training episodes, disagreement is 33.4 times smaller than realized error at the method's 100-step rollout horizon, making it a useful ranking signal but not a calibrated error bar. *About the Speaker* Joyjeet Singh is an independent researcher in physics-informed machine learning and the sole author of three arXiv preprints on implicit-reasoning models, world-model reproducibility, and the planning objectives used over learned latent dynamics. **Faster Physical AI Development with CoreWeave** Robot brains are getting bigger. Vision language action models, world models and foundation policies all demand large training runs, fast experimentation and serving that keeps up with real robots. In this session, Narendra Kumar Vadapalli, Senior Specialist Field Engineer at CoreWeave, walks through how physical AI teams are building the infrastructure behind these models today. Drawing on his work helping customers design and scale AI platforms on Kubernetes, he will cover how teams organize multimodal training data, run distributed training and simulation side by side, and move models from experiment to deployment without rebuilding their stack each time. Attendees will leave with practical patterns for scaling robot learning workloads and a look at what is coming next. *About the Speaker* [Narendra Kumar Vadapalli](https://www.linkedin.com/in/narenandu/) is a Senior Specialist Field Engineer at CoreWeave, where he has helped customers design and scale AI infrastructure since 2024. **Better Lucky than Good: How to Plan Robot Data Collection for Imitation Learning Before the First Demo** Robot algorithms used to be built by teams of specialists engineering each module. Now, with imitation learning, one developer can teach a robot a skill from demonstrations, making training data the new currency in robotics. But data is expensive: DROID took 50 people a year to collect. So which scenes should you collect? Using a low-cost SO-101 arm and Voxel51, I'll show how the right data turns a failing policy into a working one. Then I'll share a surprising result: across simulated and real robot tasks, random scene selection outperforms most structured collection strategies. I'll explain why with three simple diagnostics you can compute before recording a single demonstration, and show two stochastic modifications that let structured strategies match or beat random at the same budget. *About the Speaker* [Brent Griffin](https://www.linkedin.com/in/brent-griffin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51 specializing in low-cost ML for Physical AI. Previously, he was the Perception Lead at Agility Robotics and an assistant research scientist at the University of Michigan conducting research at the intersection of computer vision, control, and robot learning.",
+      "desc": "Chicago AI, Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robot brains and models. **Date, Time and Location** Feb 10, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027)** **Robotic World Models: Cloud Versus On-Edge** Cloud-hosted robotic world models can draw on substantial compute, while on-edge models promise local, low-latency inference; choosing between them depends on the reliability of their predictions. We examine this question through a from-scratch, gradient-verified reproduction of the proprioceptive Robotic World Model for ANYmal D, using recorded robot trajectories and CPU resources. Autoregressive training reproduces the model's long-horizon advantage over teacher forcing, while ensemble disagreement tracks the ordering of prediction errors but substantially underestimates their magnitude. On the released checkpoint's training episodes, disagreement is 33.4 times smaller than realized error at the method's 100-step rollout horizon, making it a useful ranking signal but not a calibrated error bar. *About the Speaker* Joyjeet Singh is an independent researcher in physics-informed machine learning and the sole author of three arXiv preprints on implicit-reasoning models, world-model reproducibility, and the planning objectives used over learned latent dynamics. **Faster Physical AI Development with CoreWeave** Robot brains are getting bigger. Vision language action models, world models and foundation policies all demand large training runs, fast experimentation and serving that keeps up with real robots. In this session, Narendra Kumar Vadapalli, Senior Specialist Field Engineer at CoreWeave, walks through how physical AI teams are building the infrastructure behind these models today. Drawing on his work helping customers design and scale AI platforms on Kubernetes, he will cover how teams organize multimodal training data, run distributed training and simulation side by side, and move models from experiment to deployment without rebuilding their stack each time. Attendees will leave with practical patterns for scaling robot learning workloads and a look at what is coming next. *About the Speaker* [Narendra Kumar Vadapalli](https://www.linkedin.com/in/narenandu/) is a Senior Specialist Field Engineer at CoreWeave, where he has helped customers design and scale AI infrastructure since 2024. **Better Lucky than Good: How to Plan Robot Data Collection for Imitation Learning Before the First Demo** Robot algorithms used to be built by teams of specialists engineering each module. Now, with imitation learning, one developer can teach a robot a skill from demonstrations, making training data the new currency in robotics. But data is expensive: DROID took 50 people a year to collect. So which scenes should you collect? Using a low-cost SO-101 arm and Voxel51, I'll show how the right data turns a failing policy into a working one. Then I'll share a surprising result: across simulated and real robot tasks, random scene selection outperforms most structured collection strategies. I'll explain why with three simple diagnostics you can compute before recording a single demonstration, and show two stochastic modifications that let structured strategies match or beat random at the same budget. *About the Speaker* [Brent Griffin](https://www.linkedin.com/in/brent-griffin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51 specializing in low-cost ML for Physical AI. Previously, he was the Perception Lead at Agility Robotics and an assistant research scientist at the University of Michigan conducting research at the intersection of computer vision, control, and robot learning. **Building Physical AI: From Computer Vision to Embodied Intelligence** Building Physical AI requires bridging perception, reasoning and action in real time. This session explores how computer vision, multimodal sensor fusion, reinforcement learning and Vision-Language-Action (VLA) models integrate with robotic planning and control. Drawing on real-world engineering experience, we will examine inference latency, model generalization and the trade-offs between compute capacity (TOPS), power consumption and real-time performance on NVIDIA Jetson platforms. Attendees will gain practical insights into architecting scalable, reliable robotic systems for industrial autonomy. About the Speaker [Pankaj Gopi ](https://www.linkedin.com/in/pankajgopi/)is a Global Robotics - AI Leader , specializing in Physical AI, embodied intelligence and enterprise-scale industrial automation. His experience spans the delivery of $11 million automation projects, automotive R&D, warehouse automation, computer vision and strategic technology partnerships, with a vision to accelerate the Lights-Out Decade through autonomous factories and intelligent supply chains. A recipient of the Indian Achievers’ Award and CII MILCA Awards, he holds a Master of Science in Robotics from Northeastern University, Boston.",
       "link": "https://www.meetup.com/chicago-ai-machine-learning-data-science/events/317518776/",
       "feed": "aicv",
       "auto": true,
@@ -3984,6 +4009,30 @@
       "auto": true,
       "id": "evt-d11fd0d5f764b3bfb0ddf763",
       "slug": "35e5cf341e177404"
+    },
+    {
+      "date": "2027-01-14",
+      "start": "12:00",
+      "end": "13:30",
+      "title": "re:Invent re:Cap - Virtual Session",
+      "host": "AWS Chicago",
+      "orgs": [
+        "awschicago"
+      ],
+      "type": "Meetup",
+      "venue": "Online",
+      "area": "Virtual",
+      "mode": "Virtual",
+      "topics": [
+        "data",
+        "dev"
+      ],
+      "desc": "AWS Chicago User Group Missed re:Invent or overwhelmed by the sheer number of announcements? We've got your back. Join Cleveland, Chicago + the DMV user groups for this VIRTUAL EVENT where we walk through the most exciting re:Invent happenings. We'll be joined by everyone's favorite AWS Dev Advocate, [Darko Mesaroš](https://www.linkedin.com/in/darko-mesaros/), who will present this 90-minute session. We'll see you there! Register here: [https://rhythmictech.zoom.us/webinar/register/WN_-my4oU6lTgyM2J5GHOXLzA#/registration](https://rhythmictech.zoom.us/webinar/register/WN_-my4oU6lTgyM2J5GHOXLzA#/registration) **About the Speaker** #### Darko Mesaroš As a Principal Developer Advocate at AWS, I leverage my 10+ years of experience in system administration, engineering, and DevOps to help customers and developers adopt and use AWS services and solutions. I am passionate about cloud computing, automation, and innovation, and I enjoy sharing my knowledge and insights through various channels, such as blogs, webinars, podcasts, and events. My core competencies include AWS, cloud, Windows, Linux, virtualization, Windows Server Services, Active Directory, VMWare, Hyper-V, File Services, Backup Solutions, SCCM, PowerShell, Bash, Citrix XenApp, Xen Server, Solaris, Veritas Storage, Chef, Ansible, Jenkins, CI/CD, and DevOps. I hold multiple certifications from Microsoft and AWS, such as MCITP, MCSA, and AWS Solutions Architect - Associate. I am also fluent in English, Serbian, and (almost) Hungarian, and I have an EU citizenship. My mission is to empower developers and customers with the best tools and practices to build and run scalable, reliable, and secure applications on the cloud. Oh yeah, I also collect old computers, software and technology!",
+      "link": "https://www.meetup.com/aws-chicago/events/317840374/",
+      "feed": "awschicago",
+      "auto": true,
+      "id": "evt-d2350d65c573aed5aeaaeba0",
+      "slug": "7da106f8f6183589"
     },
     {
       "date": "2027-01-21",

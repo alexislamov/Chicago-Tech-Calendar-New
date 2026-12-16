@@ -1,18 +1,6 @@
 {
-  "wisp": {
-    "url": "https://www.wisporg.com/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
   "asis": {
     "url": "https://asischicago.starchapter.com/",
-    "status": 403,
-    "checked": "2026-12-15",
-    "result": "restricted"
-  },
-  "acams": {
-    "url": "https://www.acams.org/en/chapters/united-states-midwest/chicago-chapter",
     "status": 403,
     "checked": "2026-12-15",
     "result": "restricted"
@@ -23,20 +11,20 @@
     "checked": "2026-12-15",
     "result": "restricted"
   },
+  "acams": {
+    "url": "https://www.acams.org/en/chapters/united-states-midwest/chicago-chapter",
+    "status": 403,
+    "checked": "2026-12-15",
+    "result": "restricted"
+  },
+  "wisp": {
+    "url": "https://www.wisporg.com/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
   "cjug": {
     "url": "https://cjug.org/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "foundry": {
-    "url": "https://www.meetup.com/chicago-microsoft-foundry-user-group/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "powerbi": {
-    "url": "https://www.meetup.com/chicagolandpowerbi/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -53,8 +41,8 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "illinoisjug": {
-    "url": "https://www.meetup.com/illinoisjugnorthwest/",
+  "foundry": {
+    "url": "https://www.meetup.com/chicago-microsoft-foundry-user-group/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -65,38 +53,20 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "cnug": {
-    "url": "https://www.meetup.com/The-Chicago-NET-Users-Group/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "cncf": {
-    "url": "https://ocgroups.dev/cncf",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
   "ruby": {
     "url": "https://chicagoruby.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "cloudnativeai": {
-    "url": "https://www.meetup.com/chicago-cloud-native-x-ai-tech-group/",
+  "illinoisjug": {
+    "url": "https://www.meetup.com/illinoisjugnorthwest/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "dotnetdev": {
-    "url": "https://www.meetup.com/chicagodevnet/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "phptek": {
-    "url": "https://tek.phparch.com/",
+  "powerbi": {
+    "url": "https://www.meetup.com/chicagolandpowerbi/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -107,20 +77,20 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "mlops": {
-    "url": "https://mlops.community/",
+  "cnug": {
+    "url": "https://www.meetup.com/The-Chicago-NET-Users-Group/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "aiga": {
-    "url": "https://chicago.aiga.org/",
+  "cloudnativeai": {
+    "url": "https://www.meetup.com/chicago-cloud-native-x-ai-tech-group/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "jstek": {
-    "url": "https://ti.to/phptek/jstek-2026",
+  "cncf": {
+    "url": "https://ocgroups.dev/cncf",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -131,32 +101,26 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "react": {
-    "url": "https://www.meetup.com/react-chicago/",
+  "phptek": {
+    "url": "https://tek.phparch.com/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "polsky": {
-    "url": "https://polsky.uchicago.edu/",
+  "jstek": {
+    "url": "https://ti.to/phptek/jstek-2026",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "ixda": {
-    "url": "https://www.meetup.com/IxDAChicago/",
+  "aiga": {
+    "url": "https://chicago.aiga.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "cqe": {
-    "url": "https://chicagoquantum.org/2026-summit",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "startout": {
-    "url": "https://startout.org/",
+  "dotnetdev": {
+    "url": "https://www.meetup.com/chicagodevnet/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -167,14 +131,32 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "fintex": {
-    "url": "https://www.linkedin.com/company/fintex-chicago",
+  "womenproduct": {
+    "url": "https://womenpm.org/join-our-community/chicago/",
+    "status": 202,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "polsky": {
+    "url": "https://polsky.uchicago.edu/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "evanta": {
-    "url": "https://www.evanta.com/ciso/chicago",
+  "mlops": {
+    "url": "https://mlops.community/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "startout": {
+    "url": "https://startout.org/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "cqe": {
+    "url": "https://chicagoquantum.org/2026-summit",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -185,23 +167,23 @@
     "checked": "2026-12-15",
     "result": "restricted"
   },
-  "aicollective": {
-    "url": "https://luma.com/aic-chi-20260401-openclaw",
+  "ixda": {
+    "url": "https://www.meetup.com/IxDAChicago/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "womenproduct": {
-    "url": "https://womenpm.org/join-our-community/chicago/",
+  "react": {
+    "url": "https://www.meetup.com/react-chicago/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "isc2": {
-    "url": "https://isc2chicago.org/events/",
-    "status": 403,
+  "fintex": {
+    "url": "https://www.linkedin.com/company/fintex-chicago",
+    "status": 200,
     "checked": "2026-12-15",
-    "result": "restricted"
+    "result": "reachable"
   },
   "techstars": {
     "url": "https://www.techstars.com/accelerators/chicago",
@@ -215,11 +197,17 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "issa": {
-    "url": "https://www.tickettailor.com/events/issachicago",
+  "aicollective": {
+    "url": "https://luma.com/aic-chi-20260401-openclaw",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
+  },
+  "isc2": {
+    "url": "https://isc2chicago.org/events/",
+    "status": 403,
+    "checked": "2026-12-15",
+    "result": "restricted"
   },
   "infragard": {
     "url": "https://chicagoinfragard.org/events/",
@@ -227,32 +215,32 @@
     "checked": "2026-12-15",
     "result": "restricted"
   },
+  "evanta": {
+    "url": "https://www.evanta.com/ciso/chicago",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
   "isaca": {
     "url": "https://engage.isaca.org/chicagochapter/events/calendar",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "wicys": {
-    "url": "https://www.wicys.org/organizer/wicys-chicago/",
+  "issa": {
+    "url": "https://www.tickettailor.com/events/issachicago",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "csa": {
+    "url": "https://circle.cloudsecurityalliance.org/chicago/home",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
   "burbsec": {
     "url": "https://burbsec.com/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "camps": {
-    "url": "https://www.chicagocamps.org/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "dcgchicago": {
-    "url": "http://dcgchicago.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -269,20 +257,20 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
+  "dcgchicago": {
+    "url": "http://dcgchicago.org/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "camps": {
+    "url": "https://www.chicagocamps.org/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
   "iapp": {
     "url": "https://iapp.org/community/iapp-chapters/chicago-il",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "csa": {
-    "url": "https://circle.cloudsecurityalliance.org/chicago/home",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "productalliance": {
-    "url": "https://chicagoproduct.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -293,14 +281,14 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "bsides": {
-    "url": "https://bsides312.org/",
+  "thotcon": {
+    "url": "https://www.thotcon.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "iia": {
-    "url": "https://www.theiia.org/en/chapters/united-states/illinois/chicago/",
+  "bsides": {
+    "url": "https://bsides312.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -317,14 +305,14 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "thotcon": {
-    "url": "https://www.thotcon.org/",
+  "iia": {
+    "url": "https://www.theiia.org/en/chapters/united-states/illinois/chicago/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "techweek": {
-    "url": "https://gotechchicago.com/week/",
+  "wicys": {
+    "url": "https://www.wicys.org/organizer/wicys-chicago/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -341,26 +329,25 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
+  "aiweek": {
+    "url": "https://chicagoaiweek.com/",
+    "checked": "2026-12-15",
+    "result": "unavailable"
+  },
   "aichicago": {
     "url": "https://www.meetup.com/aichicago/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "aiweek": {
-    "url": "https://chicagoaiweek.com/",
+  "enterpriseai": {
+    "url": "https://www.meetup.com/chicago-ai-llms/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "aimlentre": {
-    "url": "https://www.meetup.com/Chicago-AI-and-ML-Entrepreneurs/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "chicagoml": {
-    "url": "https://www.meetup.com/chicago-ml/",
+  "productalliance": {
+    "url": "https://chicagoproduct.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -371,8 +358,38 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
+  "analyticsclub": {
+    "url": "https://www.meetup.com/ac-ord/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "chicagoml": {
+    "url": "https://www.meetup.com/chicago-ml/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
   "wdai": {
     "url": "https://luma.com/womendefiningai",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "aimlentre": {
+    "url": "https://www.meetup.com/Chicago-AI-and-ML-Entrepreneurs/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "aitinkerers": {
+    "url": "https://chicago.aitinkerers.org/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "techweek": {
+    "url": "https://gotechchicago.com/week/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -383,8 +400,8 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "enterpriseai": {
-    "url": "https://www.meetup.com/chicago-ai-llms/",
+  "awschicago": {
+    "url": "https://www.chicagoaws.com/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -401,38 +418,8 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "awschicago": {
-    "url": "https://www.chicagoaws.com/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "aitinkerers": {
-    "url": "https://chicago.aitinkerers.org/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "analyticsclub": {
-    "url": "https://www.meetup.com/ac-ord/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "pyladies": {
-    "url": "https://www.meetup.com/Chicago-PyLadies/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
   "chipy": {
     "url": "https://www.meetup.com/_chipy_/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "nodejs": {
-    "url": "https://www.meetup.com/Chicago-Nodejs/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -443,8 +430,8 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "jschi": {
-    "url": "https://www.meetup.com/js-chi/",
+  "pyladies": {
+    "url": "https://www.meetup.com/Chicago-PyLadies/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -455,26 +442,8 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "chipma": {
-    "url": "https://www.meetup.com/chipma/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
   "chicagogo": {
     "url": "https://www.meetup.com/chicagogo/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "uxd": {
-    "url": "https://www.meetup.com/uxdchicago/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "gdg": {
-    "url": "https://gdg.community.dev/events/details/google-gdg-chicago-presents-agentic-ai-builder-lab-with-google-cloud/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -491,8 +460,38 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
+  "nodejs": {
+    "url": "https://www.meetup.com/Chicago-Nodejs/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "jschi": {
+    "url": "https://www.meetup.com/js-chi/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "uxd": {
+    "url": "https://www.meetup.com/uxdchicago/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "gdg": {
+    "url": "https://gdg.community.dev/events/details/google-gdg-chicago-presents-agentic-ai-builder-lab-with-google-cloud/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
   "womenux": {
     "url": "https://www.meetup.com/chicago-women-ux-designers-in-tech/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "uxsyn": {
+    "url": "https://www.meetup.com/uxsynergies/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -503,8 +502,14 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "aitp": {
-    "url": "https://aitpchicago.com/Events",
+  "gdi": {
+    "url": "https://www.meetup.com/Girl-Develop-It-Chicago-IL/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "figma": {
+    "url": "https://friends.figma.com/chicago/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -521,32 +526,14 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "uxsyn": {
-    "url": "https://www.meetup.com/uxsynergies/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "figma": {
-    "url": "https://friends.figma.com/chicago/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
   "p33": {
     "url": "https://gotechchicago.com/week/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "i1871": {
-    "url": "https://1871.com/",
-    "status": 200,
-    "checked": "2026-12-15",
-    "result": "reachable"
-  },
-  "gdi": {
-    "url": "https://www.meetup.com/Girl-Develop-It-Chicago-IL/",
+  "chipma": {
+    "url": "https://www.meetup.com/chipma/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
@@ -557,14 +544,26 @@
     "checked": "2026-12-15",
     "result": "reachable"
   },
-  "bdpa": {
-    "url": "https://www.chicagobdpa.org/",
+  "aitp": {
+    "url": "https://aitpchicago.com/Events",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "i1871": {
+    "url": "https://1871.com/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
   },
   "womendevs": {
     "url": "https://www.meetup.com/womandevelopers/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "result": "reachable"
+  },
+  "bdpa": {
+    "url": "https://www.chicagobdpa.org/",
     "status": 200,
     "checked": "2026-12-15",
     "result": "reachable"
