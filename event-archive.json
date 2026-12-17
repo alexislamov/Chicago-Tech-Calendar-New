@@ -2764,6 +2764,31 @@
       "slug": "9fb946284d06b902"
     },
     {
+      "date": "2026-12-17",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "ChiPy December 2026 __main__ Meeting",
+      "host": "ChiPy",
+      "orgs": [
+        "chipy"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "dev",
+        "ai",
+        "sec"
+      ],
+      "desc": "ChiPy: Chicago's Official Python User Group **ChiPy December Main Meeting** \\- Thursday\\, December 17\\, 2026\\, 6:00 PM We will have food and beverages at 6pm, with talks starting at 6:30pm. *Hosted by:* APA **In-Person:** Please fill in your full legal name and email. This information is **required** to send your invite and to allow building security to verify your name at check-in. **ChiPy December Meeting: Holiday Lightning Talks 🎄 \"Your Favorite CVE or Outage of the Year\"** Join us for our last meeting of 2026. This year we're doing a holiday tradition: a night of lightning talks about the breaches, bugs and outages that made 2026 memorable. The talks don't have to be about Python. **Lineup** 1. **The Optimizely Hack**, Philip Robare *(Intermediate)*. Attackers tampered with JavaScript served by the Optimizely A/B testing service. Visitors to affected sites got malware that could steal card data and swap crypto addresses. 2. **DevOps Claus: Adventures in Agentic Infrastructure**, Aly Sivji *(Novice)*. Building a DevOps AI agent for a Raspberry Pi homelab with Python, Ansible and Kubernetes. 3. **The eMudhra Weak-Key Incident (2026)**, Brian Herman *(Novice, 15 min)*. Eight intermediate CA private keys had tiny values (one was literally 4), so they were easy to recover. 4. **No, OAuth2, I Expect You to Lie**, Stephen Rosen *(Intermediate)*. A token revocation bug in an OAuth2 client CLI failed silently, and the spec says servers must not reveal that a revocation failed. 5. **orjson: When fast JSON becomes dangerous**, Joe Jasinski *(Novice)*. Five disclosed vulnerabilities in the orjson library, including authorization bypass, memory corruption and code execution. **Getting in:** You'll get a guest pass by email on the day of the event. Scan it at the lobby turnstiles, then take the **lower-level elevators (odd floors)** to the 69th floor. **!!Advanced Signup is Necessary!!** **RSVP required:** Register by **12:00 PM on Dec. 17** at [https://www.chipy.org/meetings/1311/](https://www.chipy.org/meetings/1311/). Please use your first and last name exactly as they appear on your legal ID, or building security can't let you in. **Further details:** https://www.chipy.org/meetings/1311/ [https://www.linkedin.com/company/chipy/](https://www.linkedin.com/company/chipy/) ***Logistics*** *When:* 📅 Thursday, December 17, 2026, 6:00 PM *Hosted by:* APA *Where:* 📍 American Planning Association (APA), 200 E Randolph St, Suite 6900, Chicago, IL 60601 (69th floor of the Aon Building)",
+      "link": "https://www.meetup.com/_chipy_/events/317861497/",
+      "feed": "chipy",
+      "auto": true,
+      "id": "evt-101d5ee347f03aaec8ffbc50",
+      "slug": "52d8f7b74a87b06a"
+    },
+    {
       "date": "2026-12-10",
       "start": "17:45",
       "end": "19:15",
@@ -3492,6 +3517,31 @@
       "slug": "28c57716b6f6dc30"
     },
     {
+      "date": "2027-01-13",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "AI for Small Businesses and Nonprofits",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "lead"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Small businesses and nonprofits are already using AI, but few have turned it into repeatable workflows, and many have no AI guidelines at all. This session is for people who do everything on a small team. In this hands-on hour, learn to prompt AI well, pick the right AI tools and automate repetitive tasks. Leave with a ready-to-use prompt library and simple guidelines for using AI responsibly on your team. Then meet other small-team professionals in small-group intros. 📍 Where: Join virtually at: [https://4way.im/smallbusiness-nonprofitsac](https://4way.im/smallbusiness-nonprofitsac) 🕓 Run of show: \\* 2nd Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Small business owners, solopreneurs and their teams \\* Nonprofit staff, development teams and executive directors \\* Freelancers and consultants who serve small organizations \\* Operations and admin staff who keep small teams running 🧠 What you'll take away: \\* How to write better prompts for everyday work \\* Which AI tools suit small teams and nonprofits, and when to use each \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for customer or donor emails, social posts, proposals and grants \\* How to use AI safely, plus simple AI guidelines for your team 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #AIForSmallBusiness #AIForNonprofits #AIToolsForSmallTeams #PromptingForSmallBusiness #AIAutomationForNonprofits #AIWorkshopForSmallTeams",
+      "link": "https://www.meetup.com/ac-ord/events/wxcgcvykccbrb/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-896e23beb4edb28e6d1613b4",
+      "slug": "627eb58c51a92ead"
+    },
+    {
       "date": "2026-12-17",
       "start": "18:00",
       "end": "21:00",
@@ -3915,6 +3965,31 @@
       "slug": "c680cc42f42385e7"
     },
     {
+      "date": "2027-01-06",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Build Your First AI Agent - A Hands-On, No-Code Introduction",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Workshop",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "dev"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Everyone is talking about AI agents, but most people haven't built one yet. In this hands-on hour, learn how to give AI clear instructions, pick the right no-code tools (like custom GPTs, Gemini Gems, Claude Projects or Copilot) and build your first agent. Leave with a ready-to-use prompt library and know what never to give an agent. No coding needed. We start with a 5-minute warm-up so everyone keeps up. 📍 Where: Join virtually at: [https://4way.im/buildaiagentac](https://4way.im/buildaiagentac) 🕓 Run of show: \\* 1st Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Operations, project and program managers \\* Administrative and executive assistants \\* Anyone in any role who repeats the same tasks every week \\* Team leads who want to automate recurring work for their team 🧠 What you'll take away: \\* How to tell AI what to do clearly \\* Which no-code tools to use, and when \\* How to automate tasks you repeat and build your first agent \\* Ready-to-use prompts for status reports, meeting notes and sorting your inbox \\* How to use AI safely: what never to share with an agent 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #BuildYourFirstAIAgent #NoCodeAIAgents #AIAgentsForBeginners #AIAutomationForTeams #PromptingForAIAgents #NoCodeAIWorkshop",
+      "link": "https://www.meetup.com/ac-ord/events/317862446/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-c110887e18ed3e63ea325fde",
+      "slug": "379a1f08f15428a4"
+    },
+    {
       "date": "2027-01-12",
       "start": "11:00",
       "end": "13:00",
@@ -4182,6 +4257,31 @@
       "auto": true,
       "id": "evt-eb49134fb8ee834d954fc3f9",
       "slug": "feb55509c79cbb20"
+    },
+    {
+      "date": "2027-01-19",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "SheLeads - AI at Work for Working Women",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Women are less likely than men to use AI tools at work, and less likely to be encouraged to try them. This session closes that gap in one practical, judgment-free hour, whatever your role or industry. Learn to prompt AI well, pick the right everyday AI tools and automate repetitive tasks. Leave with a ready-to-use prompt library and clear guidance on using AI safely at work. Then meet other working women in small-group intros. 📍 Where: Join virtually at: [https://4way.im/sheleadsac](https://4way.im/sheleadsac) 🕓 Run of show: \\* 3rd Tuesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Working women in any role, industry or career stage \\* Women managers and team leads helping their teams adopt AI \\* Women in operations, admin, HR, finance and other roles full of repetitive tasks \\* Anyone new to AI at work; no technical background needed 🧠 What you'll take away: \\* How to write better prompts and get better results from AI in any role \\* Which everyday AI tools to use at work, and when \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for reports, emails, meeting notes and planning \\* How to use AI safely: confidential data, fact-checking and company policy 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #SheLeads #WomenInAI #AIForWomen #WomenAtWork #AISkillsForWomen #AIWorkshopForWomen",
+      "link": "https://www.meetup.com/ac-ord/events/bzcgcvykccbzb/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-ecbbe819f687396cd61cb62f",
+      "slug": "81d78789b6ac2a52"
     },
     {
       "date": "2027-01-12",
