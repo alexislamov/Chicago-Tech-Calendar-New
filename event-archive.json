@@ -4113,6 +4113,31 @@
       "slug": "724a9083925ab07c"
     },
     {
+      "date": "2027-01-07",
+      "start": "16:00",
+      "end": "18:00",
+      "title": "CyberConnect: Virtual Career & Networking Hub for Cybersecurity Pros",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Networking",
+      "venue": "Online",
+      "area": "Virtual",
+      "mode": "Virtual",
+      "topics": [
+        "data",
+        "ai",
+        "sec"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Whether you're a SOC analyst, red teamer, threat intelligence expert, or just breaking into the field — **CyberConnect** is your global destination for building meaningful connections and exploring opportunities in the cybersecurity domain. This powerful, **cybersecurity networking event online** brings together cybersecurity specialists, hiring companies, and solution providers in an unmoderated, self-managed, community-led virtual environment. Perfect for job seekers, employers, freelancers, and infosec enthusiasts alike — this event enables career growth, peer learning, and real-time knowledge sharing. 🎥 **Watch how the event works with our explainer video:** 👉 [https://www.youtube.com/watch?v=VToIVvIjIPY](https://www.youtube.com/watch?v=VToIVvIjIPY) **💬 What to Expect at CyberConnect:** Join a rich virtual environment where you can **chat in real time**, join discussions in group channels, or conduct **1-on-1 video conversations** to dive deeper into opportunities and collaborations. This **online community for cybersecurity specialists** features curated channels for open conversation and focused professional engagement: * **General** – Your orientation hub for intros, announcements, and casual conversation. * **Intros** – Introduce yourself, your role in cybersecurity, or just share a fun fact and meet peers. * **Networking** – Showcase your current projects, open-source contributions, or job aspirations. * **Help Wanted** – Post or respond to open calls for SOC support, pen testers, or digital forensics pros. * **Industry Room Tech** – Stay sharp on industry trends, tools, frameworks, and methodologies. * **CTFs & Collaboration** – A dedicated zone for **ethical hacking collaboration groups** and red/blue team brainstorming. * **Tools & Techniques** – Discuss and demo the latest utilities, workflows, and cyber strategies in this **cybersecurity skill sharing platform**. This is not just a **virtual cyber career fair** — it's a living, breathing ecosystem for cybersecurity innovation, learning, and hiring. **📍 Where:** Join virtually at: 👉 [https://4way.im/cyberspecialistac](https://4way.im/cyberspecialistac) **🕓 When:** Sessions run from **4:00 PM – 6:00 PM local time**. Drop in to connect and contribute. **👤 Who Should Attend:** * Cybersecurity professionals across SOC, GRC, DevSecOps, and penetration testing * Recruiters and employers hiring cybersecurity talent * Students and graduates exploring careers in ethical hacking or cyber defense * Researchers, consultants, and cyber product developers * Anyone passionate about infosec, privacy, and threat detection **🧠 Why Attend:** * Connect with like-minded professionals across the globe * Explore real-time hiring opportunities or freelance gigs * Discover new tools and red/blue teaming techniques * Join hands-on channels for community-driven knowledge exchange * Demo your work or learn from the best in **AI-driven security**, cloud security, and more * Build strong relationships in the cyber domain through **1-1 video/text chats** **❓ Have Questions or Suggestions?** Reach out to us at: 👉 [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) **🔖 Hashtags:** #CyberConnect #CybersecurityNetworkingEventOnline #VirtualCyberCareerFair #OnlineCommunityForCybersecuritySpecialists #EthicalHackingCollaborationGroup #CybersecuritySkillSharingPlatform #InfosecNetworking #CyberJobs #RedTeamBlueTeam #SOCNetworking #GlobalCyberNetworking",
+      "link": "https://www.meetup.com/ac-ord/events/317878712/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-c82506823e4edb0d7b504d0a",
+      "slug": "8ad50f2e38ddaedf"
+    },
+    {
       "date": "2026-12-22",
       "start": "18:00",
       "end": "23:55",
@@ -4159,6 +4184,31 @@
       "auto": true,
       "id": "evt-cb3fb703cf6f994c1cb00695",
       "slug": "253f247ff9533d51"
+    },
+    {
+      "date": "2027-01-07",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Relaunch Your Career - AI Skills and Networking After a Career Break",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Networking",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. You stepped away for caregiving, family, health or life, and you're ready to relaunch. Your experience didn't expire, but the tools at work have changed, especially AI. In this hands-on hour, catch up fast: learn to prompt AI well, pick the right AI tools and automate repetitive tasks. Leave with a ready-to-use prompt library and the basics of using AI safely. Then connect with other relaunchers in small-group intros. 📍 Where: Join virtually at: [https://4way.im/relaunchac](https://4way.im/relaunchac) 🕓 Run of show: \\* 1st Thursday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Professionals relaunching after a career break of any length \\* Parents and caregivers returning to work \\* Relaunchers considering a change of field \\* Anyone planning a return in the next 6–12 months 🧠 What you'll take away: \\* How to write better prompts and get better results from AI \\* Which AI tools teams use at work today, and when to use each \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for your relaunch and your first weeks back \\* How to use AI safely: what to share, what to double-check and what to avoid 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #RelaunchYourCareer #ReturnToWork #CareerRelaunchWithAI #AISkillsForReturners #NetworkingAfterACareerBreak #AIWorkshopForRelaunchers",
+      "link": "https://www.meetup.com/ac-ord/events/317875589/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-cb840c80c1070cf74434c996",
+      "slug": "c58bbb8d5afd7efa"
     },
     {
       "date": "2027-03-11",
