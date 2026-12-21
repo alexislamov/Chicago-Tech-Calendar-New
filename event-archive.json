@@ -3639,6 +3639,29 @@
       "slug": "0e2114046e25bc48"
     },
     {
+      "date": "2027-02-18",
+      "start": "18:00",
+      "end": "20:00",
+      "title": "February Go / Golang meetup: Technical talks & discussion",
+      "host": "ChicaGo",
+      "orgs": [
+        "chicagogo"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "dev"
+      ],
+      "desc": "ChicaGo See technical talks, and talk with fellow Go developers about software today. We're not a software user group, as we don't talk much about language features. We mainly talk about practical things we use at work. Join us the 3rd Thursday of each month in the Loop. **Registration is on Luma** Please register on Luma to get in: https://luma.com/w3dtvhdg The venue has a capacity limit. **Talks** * TBD **Schedule** * 6:00: Arrive and chat * ​6:10: Guided introductions (get to know a little about everyone) * 6:30: Technical talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15). Videos from past meetups: https://www.youtube.com/@chicagogolang",
+      "link": "https://www.meetup.com/chicagogo/events/317899334/",
+      "feed": "chicagogo",
+      "auto": true,
+      "id": "evt-94a91de5d4ebeb4553e88389",
+      "slug": "b9159f84a6c0307a"
+    },
+    {
       "date": "2026-12-11",
       "start": "16:00",
       "end": "18:00",
@@ -4299,7 +4322,7 @@
         "dev",
         "ai"
       ],
-      "desc": "ChicaGo Gather with other gophers who write Go/Golang in Chicago. Watch technical talks! Talk with humans! This event is for anyone who writes Go, has written Go, is interested in writing Go, or is interested in becoming a past writer of Go. **Registration is on Luma** Please register on Luma to get in: https://luma.com/dicht5v7 The venue has a capacity limit. **Talks** * ​Abhishek Tripath: The [ARK](https://github.com/atripati/ark/?utm_source=luma) open source project's runtime supervision and observability for agents * More, email ryan@ryankienstra.com if you want to speak **Schedule** * 6:00: Arrive and chat * 6:30: Technical talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15).",
+      "desc": "ChicaGo See technical talks, and talk with fellow Go developers about software today. We're not a software user group, as we don't talk much about language features. We mainly talk about practical things we use at work. We meet the 3rd Thursday of every month in the Loop. **Registration is on Luma** Please register on Luma to get in: https://luma.com/dicht5v7 The venue has a capacity limit. **Talks** * ​Abhishek Tripathi: The [ARK](https://github.com/atripati/ark/?utm_source=luma) open source project's runtime supervision and observability for agents * More, email ryan@ryankienstra.com if you want to speak **Schedule** * 6:00: Arrive and chat * ​6:10: Guided introductions (get to know a little about everyone) * 6:30: Technical talks with Q&A * 7:30-7:50: Chat **Directions** Go to the main Harold Washington Library entrance at 400 S State. Take the elevator to the 8th floor, and go to the far right corner of that floor for Meeting Room A (8S 15). Videos of previous meetups: https://www.youtube.com/@chicagogolang/",
       "link": "https://www.meetup.com/chicagogo/events/317514827/",
       "feed": "chicagogo",
       "auto": true,
