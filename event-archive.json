@@ -2714,6 +2714,29 @@
       "slug": "1f39c8e0e9dcc08d"
     },
     {
+      "date": "2027-02-04",
+      "start": "14:00",
+      "end": "17:00",
+      "title": "CigarSec - Co-Working & Cigars before Prime!",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events Attention all IT enthusiasts and cigar aficionados! Get ready to kick off BurbsecPrime in style with CigarSec, the ultimate pre-event meetup that combines the best of both worlds. Come **co-work** at CigarSec and beat the traffic to Prime at the same time! Whether you're a seasoned cigar connoisseur or simply curious about the art of cigar smoking, CigarSec welcomes you with open arms. Imagine mingling with like-minded individuals, sharing your passion for technology while savoring the rich flavors and aromas of premium cigars and coffees. It's the perfect opportunity to network, make new friends, and indulge in a luxurious experience before diving into the excitement of BurbsecPrime. Don't miss out on this unique gathering where the worlds of IT and cigars collide.",
+      "link": "https://www.meetup.com/burbsec/events/317285216/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-0456ba094ef972fdf4116835",
+      "slug": "e8aa595e65634427"
+    },
+    {
       "date": "2027-01-14",
       "start": "18:00",
       "end": "23:59",
@@ -2913,6 +2936,31 @@
       "auto": true,
       "id": "evt-24d2e09f3830f31f60f524bb",
       "slug": "f6b4ea427998a3b5"
+    },
+    {
+      "date": "2027-01-28",
+      "start": "18:00",
+      "end": "22:00",
+      "title": "Burbsec East - SPONSORED BY CHAINGUARD!",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "grc",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events **THIS MONTH'S SPONSOR is [CHAINGUARD!!](https://chainguard.dev)** 🚀🔐 **Unlock the Excitement at Burbsec!** 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec? We have **NO DUES, NO PRESENTATIONS, and NO PUSHY SALESPEOPLE OR RECRUITERS!** **A Community Just Like You:** We promise you'll fit right in! Whether you're passionate about infosec, love indulging in memes, enjoy a good beer, or appreciate compliance jokes (among other things), we've got you covered. Our diverse skill set ranges from novice to expert, and yes, we even dabble in paper hat making! **Connections That Matter:** At Burbsec East, you'll find more than just like-minded people. You'll make valuable contacts, form genuine friendships, and expand your network of professional connections. These are the kinds of connections that come in handy when you're tackling that thorny problem at work, at home, or in the job market. **Come whenever:** Don't worry about being fashionably late! People will start rolling in after work around 6 pm, and we keep the vibe going until the bar closes at 10! **Stay Connected:** Discord: [tinyurl.com/burbchat](https://tinyurl.com/burbchat) Web: [burbsec.com](http://burbsec.com/) Twitter: [@burbseceast](https://www.x.com/burbseceast) BlueSky: [@east.butbsec.com](https://bsky.app/profile/east.burbsec.com) Mastodon: [infosec.exchange/@burbseceast](https://infosec.exchange/@burbseceast)",
+      "link": "https://www.meetup.com/burbsec/events/317825108/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-24dd0a48bd26499490ed9d97",
+      "slug": "4abc22cb662b4917"
     },
     {
       "date": "2026-12-22",
@@ -4107,6 +4155,31 @@
       "auto": true,
       "id": "evt-c110887e18ed3e63ea325fde",
       "slug": "379a1f08f15428a4"
+    },
+    {
+      "date": "2027-01-12",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "AI for Sales - Put AI to Work in Your Everyday Selling",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "pm"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Sales teams lose hours every week to research, admin and follow-ups. In this hands-on hour, learn how to get that time back: prompt AI well, pick the right AI tools for your day and automate repetitive tasks. Leave with a ready-to-use prompt library and the do's and don'ts of using customer data with AI. Then meet other sales professionals in small-group intros. 📍 Where: Join virtually at: [https://4way.im/aisalesac](https://4way.im/aisalesac) 🕓 Run of show: \\* 2nd Tuesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Account executives, SDRs/BDRs and account managers \\* Customer success and partnerships professionals \\* Sales managers and revenue operations teams \\* Founders and consultants who sell 🧠 What you'll take away: \\* How to write better prompts for sales \\* Which AI tools to use, and when \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for prospecting, outreach, call prep and follow-ups \\* How to use AI safely: do's and don'ts for customer data and your CRM 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #AIForSales #AIToolsForSales #PromptingForSales #SalesAutomationWithAI #AIForSalesTeams #AISalesWorkshop",
+      "link": "https://www.meetup.com/ac-ord/events/317933369/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-c191d522d29ad92dbae0b113",
+      "slug": "c926e639fd8bec1d"
     },
     {
       "date": "2027-01-12",
