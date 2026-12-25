@@ -2689,6 +2689,31 @@
       "slug": "c00076ae73cff92d"
     },
     {
+      "date": "2027-01-16",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Build Your Tech Portfolio: Create & Publish Your First Project",
+      "host": "Chicago Women Developers",
+      "orgs": [
+        "womendevs"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "dev",
+        "career",
+        "startup"
+      ],
+      "desc": "Chicago Women Developers We use sliding scale pricing: REDUCED for 20% off, ACCESS for 40% off. **[Register Here](https://www.eventbrite.com/e/2005605640460) before the event!** Want to build a website or create your own tech project but don't know where to start? Join Womxn Built for a hands-on, beginner-friendly coding workshop! We'll learn, experiment, and build together. No prior coding experience needed. ### What you'll learn * Create your own portfolio website * Build a simple project to showcase your skills * Connect your project to your portfolio * Publish your work online so you can share it! ### Agenda **12:00–12:15** — Meeting, icebreaker, going over work packet **12:15–1:00** — Build your portfolio website with Claude **1:00–1:45** — Learn about what your code is doing! Start your first project **1:45–2:00** — Break **2:00–2:45** — Finish your project, Publish your work, get your own free domain! **2:45–3:00** — Share, connect & wrap up ### Who is welcome? Women and gender-diverse people of all experience levels and ages. Whether you're exploring tech, changing careers, or building something of your own, we'd love to have you! Bring: A laptop, charger, notetaking tools, and curiosity! ### Tickets We offer sliding-scale tuition to make our classes more accessible. Please select the tier that best fits your financial circumstances. **[Register Here.](https://www.eventbrite.com/e/2005605640460)**[ ](https://www.eventbrite.com/e/2005605640460) * Standard: $99 * REDUCED: $79 * ACCESS: $59 Each workshop is limited to 10 students to ensure everyone receives personalized guidance and support. ### About Womxn Built We're a Chicago-based community helping womxn learn technology, build businesses, and create opportunities together through hands-on education and in-person connection. Come as you are. Let's build something together! \\- Devina\\, Founder of Womxn Built",
+      "link": "https://www.meetup.com/womandevelopers/events/317948704/",
+      "feed": "womendevs",
+      "auto": true,
+      "id": "evt-02022574f07d7b7e832bfd9e",
+      "slug": "af6de6c46d59a5e0"
+    },
+    {
       "date": "2026-12-15",
       "start": "11:00",
       "end": "13:00",
@@ -2887,6 +2912,31 @@
       "slug": "9d5d89dc7590d450"
     },
     {
+      "date": "2027-01-20",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "GitHub 101: Create Your First Repository | Online",
+      "host": "Chicago Women Developers",
+      "orgs": [
+        "womendevs"
+      ],
+      "type": "Meetup",
+      "venue": "Online",
+      "area": "Virtual",
+      "mode": "Virtual",
+      "topics": [
+        "dev",
+        "career",
+        "startup"
+      ],
+      "desc": "Chicago Women Developers We use sliding scale pricing: REDUCED for 20% off **[Register Here](https://www.eventbrite.com/e/github-101-create-your-first-repository-online-tickets-2007032770043?aff=oddtdtcreator) before the event if you don't have Paypal** Learn how to use GitHub, one of the most essential tools in technology. We'll walk through creating your first repository, creating a website, making commits, and understanding how engineers use GitHub to build and collaborate on projects safely. **Outcome:** You'll walk away with your first GitHub repository and the confidence to start building your own projects and creating your own public websites. Beginner-friendly. No coding experience required. ### **Tickets** We offer sliding-scale tuition to make our classes more accessible. Please select the tier that best fits your financial circumstances. * **Standard:** $40 * **Reduced:** $30 ### About Womxn Built We're a Chicago-based community helping womxn learn technology, build businesses, and create opportunities together through hands-on education and in-person connection. Come as you are. Let's build something together! \\- Devina\\, Founder of Womxn Built",
+      "link": "https://www.meetup.com/womandevelopers/events/317948542/",
+      "feed": "womendevs",
+      "auto": true,
+      "id": "evt-2158fd33757b0feea8998811",
+      "slug": "96bbe2298c99b779"
+    },
+    {
       "date": "2026-12-01",
       "start": "11:00",
       "end": "13:00",
@@ -2985,6 +3035,31 @@
       "auto": true,
       "id": "evt-28c39e776d446546c49984e4",
       "slug": "817ad1f87ea31407"
+    },
+    {
+      "date": "2027-01-23",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Using Secure AI Agents: Security & Privacy in the AI Age (Paid Class)",
+      "host": "Chicago Women Developers",
+      "orgs": [
+        "womendevs"
+      ],
+      "type": "Workshop",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "dev",
+        "career",
+        "ai"
+      ],
+      "desc": "Chicago Women Developers We use sliding scale pricing: REDUCED for 20% off, ACCESS for 40% off. **[Register Here](https://www.eventbrite.com/e/using-secure-ai-agents-security-privacy-in-the-ai-age-tickets-2005605720700?aff=oddtdtcreator) before the event!** Using AI to write code or build projects but not sure how to identify security risks or whether your AI agent is doing something it shouldn't? Join Womxn Built for a hands-on, beginner-friendly workshop where we'll explore how AI coding agents work, understand their security risks, and learn how to use them more securely and confidently. No prior cybersecurity or coding experience is required. Don't copy and paste someone elses context file for your coding agent, understand what AI is doing and how to do it securely. ### What you'll learn * Understand how AI coding agents work and interact with your computer, code, and data. * Identify common security and privacy risks when using AI agents. * Recognize insecure code and potentially dangerous agent behavior. * Create context and instruction files that guide your AI agents toward secure & privacy concious behavior based on your needs ### Agenda **12:00–12:15** — Meet, icebreaker, going over work packet **12:15–1:00** — Understanding AI agents: what they do, how they work, and what they can access **1:00–1:45** — Hands-on exercises: identifying security risks and insecure agent-generated code **1:45–2:00** — Break **2:00–2:45** — Create your own security-focused context files and test your agent's behavior **2:45–3:00** — Share, connect & wrap up ### Who's welcome? Women and gender-diverse people of all experience levels and all ages. Whether you're exploring AI, learning to code, building a business, or already using AI tools in your daily work, this workshop is designed to help you develop practical AI security skills. **Bring:** A laptop, charger, notetaking tools, and curiosity! ### **Tickets** We offer sliding-scale tuition to make our classes more accessible. Please select the tier that best fits your financial circumstances. Not sure which tier is right for you? Visit [womxnbuilt.com/classes](https://womxnbuilt.com/classes?utm_source=chatgpt.com) for our pricing guidelines. [Register Here](https://www.eventbrite.com/e/using-secure-ai-agents-security-privacy-in-the-ai-age-tickets-2005605720700?aff=oddtdtcreator) **before the event!** * **Standard:** $99 * **REDUCED:** $79 * **ACCESS:** $59 Each workshop is limited to 10 students to ensure everyone receives personalized guidance and support. ### About Womxn Built We're a Chicago-based community helping womxn learn technology, build businesses, and create opportunities together through hands-on education and in-person connection. Come as you are. Let's learn, experiment, and build together! \\- Devina\\, Founder of Womxn Built",
+      "link": "https://www.meetup.com/womandevelopers/events/317948531/",
+      "feed": "womendevs",
+      "auto": true,
+      "id": "evt-2c36bc6b7e08b6ab4b7811aa",
+      "slug": "6fafc9bc90e9dd5b"
     },
     {
       "date": "2027-01-05",
@@ -3612,6 +3687,31 @@
       "auto": true,
       "id": "evt-819306a6a573365c98ef3d76",
       "slug": "28c57716b6f6dc30"
+    },
+    {
+      "date": "2027-01-30",
+      "start": "12:00",
+      "end": "15:00",
+      "title": "Crack the Coding Interview: Prep & Mock Interviews (Paid Class)",
+      "host": "Chicago Women Developers",
+      "orgs": [
+        "womendevs"
+      ],
+      "type": "Workshop",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "dev",
+        "career",
+        "data"
+      ],
+      "desc": "Chicago Women Developers We use sliding scale pricing: REDUCED for 20% off, ACCESS for 40% off. **[Register Here](https://www.eventbrite.com/e/crack-the-coding-interview-prep-mock-interviews-tickets-2005605842063) before the event!** Have you been going to technical interview after technical interview but haven't managed to get past the first couple rounds? Coding interviews can be hard and intimidating. How do you prepare effectively, communicate your technical knowledge, and show up confidently in today's competitive job market? Join Womxn Built for a hands-on coding interview preparation workshop where we'll solve technical problems, practice mock interviews, exchange feedback, and build effective interview strategies together. This workshop is designed for intermediate and advanced students with previous programming experience. ### What you'll learn * Understand what interviewers look for during technical interviews. * Develop strategies for breaking down and solving coding problems. * Communicate your thought process and technical decisions effectively. * Recognize common coding interview patterns and mistakes. * Practice giving and receiving constructive technical feedback. ### Agenda **12:00–12:15** — Meet, icebreaker, go over work packet **12:15–1:00** — Understanding technical interviews, common coding challenges, and problem-solving strategies **1:00–1:45** — Hands-on coding challenges and collaborative problem-solving **1:45–2:00** — Break **2:00–2:45** — Mock coding interviews, rotating between interviewer and interviewee roles **2:45–3:00** — Feedback, interview preparation resources & wrap up ### Who's welcome? Women and gender-diverse people with intermediate or advanced programming experience. Whether you're preparing for upcoming interviews, transitioning into a technical role, returning to the workforce, or looking to sharpen your interview skills, this workshop is for you. Participants should be comfortable with basic programming concepts such as functions, loops, conditionals, and common data structures. **Bring:** A laptop, charger, notetaking tools, and curiosity! ### Tickets We offer sliding-scale tuition to make our classes more accessible. Please select the tier that best fits your financial circumstances. **[Register Here](https://www.eventbrite.com/e/crack-the-coding-interview-prep-mock-interviews-tickets-2005605842063) before the event!** \\- Standard: $99 \\- REDUCED: $79 \\- ACCESS: $59 Each workshop is limited to 10 students to ensure everyone receives personalized guidance and support. ### About Womxn Built We're a Chicago-based community helping womxn learn technology, build businesses, and create opportunities together through hands-on education and in-person connection. Come as you are. Let's practice, learn, and grow together! \\- Devina\\, Founder of Womxn Built",
+      "link": "https://www.meetup.com/womandevelopers/events/317948671/",
+      "feed": "womendevs",
+      "auto": true,
+      "id": "evt-848cbe066c00924e25fe9d26",
+      "slug": "237f70d113e74a47"
     },
     {
       "date": "2027-01-13",
@@ -4524,6 +4624,31 @@
       "auto": true,
       "id": "evt-e260d39b5398358e94d2248d",
       "slug": "bc20ef660f53712d"
+    },
+    {
+      "date": "2027-01-21",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Military Spouses and Veterans - Remote Ready Careers and AI Skills",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Frequent moves, licensing hurdles and child care make it hard for military spouses to build a career, and many veterans want a career that goes where they go. AI skills travel with you. In this hands-on hour, learn to prompt AI well, pick the right AI tools for remote work and your job search, and automate repetitive tasks. Leave with a ready-to-use prompt library and the basics of using AI safely. Then network with other military spouses and veterans. 📍 Where: Join virtually at: [https://4way.im/militaryac](https://4way.im/militaryac) 🕓 Run of show: \\* 3rd Thursday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Military spouses and partners \\* Veterans and transitioning service members \\* National Guard and Reserve members \\* Military-connected job seekers planning a move 🧠 What you'll take away: \\* How to write better prompts and get better results from AI \\* Which AI tools to use for remote work and your job search \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for describing your military experience and applying to remote jobs \\* How to use AI safely: what to share, what to double-check and what to avoid 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #MilitarySpouses #Veterans #MilitarySpouseCareers #VeteranCareers #AISkillsForVeterans #AIWorkshopForMilitaryFamilies",
+      "link": "https://www.meetup.com/ac-ord/events/mzcgcvykccbcc/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-e35126ec3018b91ed96ace7e",
+      "slug": "f6fb0f1a4bf2c404"
     },
     {
       "date": "2026-12-05",
