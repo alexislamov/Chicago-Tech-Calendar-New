@@ -3412,6 +3412,31 @@
       "slug": "cc241ac91fb5b175"
     },
     {
+      "date": "2027-01-20",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Global Talent Connect - Upskill with AI",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. You bring skills and experience from around the world. This session helps you add the AI skills employers increasingly look for. In this hands-on hour, explained in plain language, learn to prompt AI well, pick the right everyday AI tools for work and your job search, and automate repetitive tasks. Leave with a ready-to-use prompt library and the basics of using AI safely. No technical background needed. Afterward, stay for optional networking with internationally trained professionals from many fields. 📍 Where: Join virtually at: [https://4way.im/globalconnectac](https://4way.im/globalconnectac) 🕓 Run of show: \\* 3rd Wednesday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Internationally trained professionals \\* Newcomers and recent arrivals \\* International students and recent graduates \\* Anyone looking to build practical AI skills for their career 🧠 What you'll take away: \\* How to write better prompts, in plain language \\* Which everyday AI tools to use for work and your job search \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for workplace emails, job applications and interview prep \\* How to use AI safely: what to share, what to double-check and what to avoid 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #GlobalTalentConnect #InternationalProfessionals #AISkillsForNewcomers #AIForJobSeekers #GlobalTalentNetworking #AIWorkshopForInternationalTalent",
+      "link": "https://www.meetup.com/ac-ord/events/317964089/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-636f69bea635551b4035c68a",
+      "slug": "84c40f899cda5f7c"
+    },
+    {
       "date": "2026-12-18",
       "start": "18:00",
       "end": "20:00",
@@ -3786,6 +3811,30 @@
       "auto": true,
       "id": "evt-8e5275807f5aa9a96fa97072",
       "slug": "3021dec7bcbb9cfb"
+    },
+    {
+      "date": "2027-01-14",
+      "start": "18:00",
+      "end": "21:00",
+      "title": "Burbsec North - Sponsors Welcome",
+      "host": "BurbSec",
+      "orgs": [
+        "burbsec"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "sec",
+        "career"
+      ],
+      "desc": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events BurbSec North is the Northern Suburb offshoot of the famous Chicagoland BurbSec meetups. Information Security enthusiasts of all skill and career levels are welcome to join us for a few beers and complaints about work (or the lack thereof)! We average about 10-15 attendees each month, many of whom have been coming for years! Our location offers excellent beers as well as a full pub menu! Finally, don't forget to join the BurbSec chat servers! Our Discord service is very active. BurbSec Discord: ([https://discord.gg/VVYDZYmd2w](https://discord.gg/VVYDZYmd2w)) Bluesky: @north.burbsec.com Mastodon: @BurbSecNorth@infosec.exchange Twitter: ([https://twitter.com/burbsecnorth](https://twitter.com/burbsecnorth))",
+      "link": "https://www.meetup.com/burbsec/events/317961227/",
+      "feed": "burbsec",
+      "auto": true,
+      "id": "evt-8f0b33a9de08b4d7be0b241c",
+      "slug": "9986cf4b07e6d3cd"
     },
     {
       "date": "2026-12-17",
