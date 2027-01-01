@@ -3140,7 +3140,7 @@
       "date": "2027-01-14",
       "start": "17:00",
       "end": "20:00",
-      "title": "BurbSec Southeast - Sponsors Welcome",
+      "title": "BurbSec Southeast - Sponsored by Green Earth Recycling",
       "host": "BurbSec",
       "orgs": [
         "burbsec"
@@ -4527,6 +4527,31 @@
       "auto": true,
       "id": "evt-cb840c80c1070cf74434c996",
       "slug": "c58bbb8d5afd7efa"
+    },
+    {
+      "date": "2027-01-21",
+      "start": "11:00",
+      "end": "13:00",
+      "title": "Military Spouses and Veterans - Remote Ready Careers and AI Skills",
+      "host": "Analytics.Club Chicago",
+      "orgs": [
+        "analyticsclub"
+      ],
+      "type": "Meetup",
+      "venue": "See event page",
+      "area": "",
+      "mode": "In person",
+      "topics": [
+        "data",
+        "ai",
+        "career"
+      ],
+      "desc": "Analytics.Club Chicago: Data & AI Community, Connect. Grow. Frequent moves, licensing hurdles and child care make it hard for military spouses to build a career, and many veterans want a career that goes where they go. AI skills travel with you. In this hands-on hour, learn to prompt AI well, pick the right AI tools for remote work and your job search, and automate repetitive tasks. Leave with a ready-to-use prompt library and the basics of using AI safely. Then network with other military spouses and veterans. 📍 Where: Join virtually at: [https://4way.im/militaryac](https://4way.im/militaryac) 🕓 Run of show: \\* 3rd Thursday of every month \\* 1 hour of hands-on learning \\* 1 hour of optional networking (small-group intros, cameras optional) 👤 Who should attend: \\* Military spouses and partners \\* Veterans and transitioning service members \\* National Guard and Reserve members \\* Military-connected job seekers planning a move 🧠 What you'll take away: \\* How to write better prompts and get better results from AI \\* Which AI tools to use for remote work and your job search \\* How to automate tasks you repeat and build simple agents \\* Ready-to-use prompts for describing your military experience and applying to remote jobs \\* How to use AI safely: what to share, what to double-check and what to avoid 🎓 Keep learning (free certificate) ❓ Have Questions or Suggestions? Reach out to us at: [https://noworkerleftbehind.org/event_support](https://noworkerleftbehind.org/event_support) 🔖 Hashtags: #MilitarySpouses #Veterans #MilitarySpouseCareers #VeteranCareers #AISkillsForVeterans #AIWorkshopForMilitaryFamilies",
+      "link": "https://www.meetup.com/ac-ord/events/318044830/",
+      "feed": "analyticsclub",
+      "auto": true,
+      "id": "evt-d03c6d1a7cb932576efce887",
+      "slug": "a6a5a3c5e01b0eb8"
     },
     {
       "date": "2027-03-11",
